@@ -1,0 +1,1718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#5a5bd8">
+<title>Strangers on a train — Past simple (A2)</title>
+<style>
+:root{--bg:#f7f4ee;--card:#ffffff;--ink:#20242e;--mut:#6b7280;--primary:#5a5bd8;--primary-soft:#eceafd;--primary-ink:#3f40b8;--accent:#f2795c;--accent-soft:#fdeee9;--ok:#2f9e63;--ok-soft:#e6f6ec;--warn:#b7791f;--warn-soft:#fdf3df;--line:#e7e2d8;--r:14px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(620px 320px at 88% -60px,var(--primary-soft),transparent 70%),radial-gradient(520px 280px at -90px 34%,var(--accent-soft),transparent 70%);opacity:.75;pointer-events:none}
+::selection{background:var(--primary-soft);color:var(--primary-ink)}
+h1{font-size:clamp(26px,6vw,40px);line-height:1.15;margin:10px 0 6px}
+h2{font-size:22px;margin:0;line-height:1.25}
+h3{font-size:18px;margin:0 0 10px}
+h4{font-size:13px;margin:18px 0 6px;color:var(--primary-ink);text-transform:uppercase;letter-spacing:.5px}
+p{margin:0 0 10px}
+button{font:inherit;color:inherit}
+input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px;border-radius:6px}
+img{max-width:100%;display:block}
+*{scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--line);border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:var(--primary)}
+.site-head{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(32,36,46,.06)}
+.head-inner{max-width:880px;margin:0 auto;padding:10px 16px 8px}
+.head-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.brand{font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sound-btn{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:700;cursor:pointer;transition:border-color .15s,background .15s}
+.sound-btn:hover{border-color:var(--primary)}
+.sound-btn.muted{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
+.head-label{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--mut);margin:7px 0 5px;font-weight:600}
+.head-label .lvl{font-size:11px;color:var(--primary-ink);background:var(--primary-soft);padding:1px 8px;border-radius:999px;font-weight:700}
+.progress{height:6px;background:var(--line);border-radius:999px;overflow:hidden}
+.progress-fill{height:100%;background:var(--accent);width:10%;border-radius:999px;transition:width .45s ease}
+.rail{display:flex;gap:6px;margin-top:8px;overflow-x:auto;padding-bottom:3px}
+.rail-dot{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--mut);font-size:11px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;transition:border-color .15s,background .15s,transform .1s}
+.rail-dot:hover{border-color:var(--primary);transform:translateY(-1px)}
+.rail-dot.current{background:var(--primary);border-color:var(--primary);color:var(--card)}
+main{max-width:880px;margin:0 auto;padding:20px 16px 120px}
+.lesson-section>*+*{margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 2px 10px rgba(32,36,46,.05);padding:20px}
+.hero{background:linear-gradient(135deg,var(--primary),#7b7ce6);color:var(--card);border-radius:var(--r);padding:26px 22px;position:relative;overflow:hidden;box-shadow:0 10px 26px rgba(90,91,216,.28)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(340px 200px at 90% 0%,rgba(255,255,255,.16),transparent 70%),radial-gradient(260px 180px at 0% 100%,rgba(255,255,255,.1),transparent 70%);pointer-events:none}
+.hero-flex{position:relative;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.hero-copy{flex:1 1 240px;min-width:0}
+.badge-row{display:flex;gap:8px;flex-wrap:wrap}
+.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:3px 12px;border-radius:999px;font-size:12.5px;font-weight:700}
+.hero-sub{opacity:.94;font-size:15px;margin:0}
+.hero-visual{flex:none;line-height:1}
+.hero-emoji{font-size:66px;display:inline-block;animation:bob 5s ease-in-out infinite;filter:drop-shadow(0 8px 14px rgba(32,36,46,.28))}
+.hero-chips{position:relative;display:flex;gap:8px;margin-top:18px}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:4px 13px;font-size:18px;animation:bob 4.5s ease-in-out infinite}
+.chip-2{animation-delay:.7s}.chip-3{animation-delay:1.4s}
+.desc-box{background:var(--primary-soft);color:var(--primary-ink);padding:14px 16px;border-radius:var(--r);font-size:15.5px}
+.h-sm{font-size:16px;margin:0 0 10px}
+.goals{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.goals li{padding-left:26px;position:relative;font-size:15.5px}
+.goals li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab-btn{padding:9px 18px;border-radius:11px;border:1.5px solid var(--line);background:var(--card);color:var(--mut);font-weight:700;font-size:14.5px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.tab-btn.active{background:var(--primary-soft);color:var(--primary);border-color:var(--primary)}
+.tab-panel{margin-top:14px}
+.wl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(142px,1fr));gap:8px;margin-bottom:12px}
+.wl-item{display:flex;align-items:center;gap:8px;width:100%;text-align:left;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;font-weight:600;font-size:15px;transition:border-color .15s,transform .12s,box-shadow .15s}
+.wl-item:hover{border-color:var(--primary);transform:translateY(-1px);box-shadow:0 4px 12px rgba(90,91,216,.12)}
+.wl-num{color:var(--mut);font-size:12px;font-weight:700;min-width:18px}
+.wl-word{flex:1;min-width:0}
+.wl-type{font-size:10px;color:var(--mut);border:1px solid var(--line);padding:1px 6px;border-radius:999px;font-weight:700}
+.wl-check{color:var(--ok);font-weight:800}
+.btn-primary{background:var(--primary);color:var(--card);border:none;border-radius:12px;padding:12px 22px;font-weight:700;font-size:16px;cursor:pointer;box-shadow:0 6px 16px rgba(90,91,216,.3);transition:transform .15s,box-shadow .15s}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(90,91,216,.38)}
+.btn-primary:active{transform:scale(.97)}
+.btn-primary:disabled{opacity:.7;cursor:default;transform:none}
+.btn-cta{width:100%;padding:15px;font-size:17px}
+.btn-ghost{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 18px;font-weight:600;font-size:14.5px;cursor:pointer;transition:border-color .15s,transform .1s}
+.btn-ghost:hover{border-color:var(--primary)}
+.btn-ghost:active{transform:scale(.97)}
+.btn-ghost:disabled{opacity:.6;cursor:default}
+.btn-small{padding:8px 14px;font-size:13.5px;border-radius:10px}
+.hint{font-size:12.5px;color:var(--mut);margin:10px 0 0}
+.usage{background:var(--primary-soft);color:var(--primary-ink);border-radius:10px;padding:10px 13px;font-size:14.5px;margin:0}
+.table-wrap{overflow-x:auto;border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th{background:var(--primary-soft);color:var(--primary-ink);text-align:left;padding:8px 12px;border:1px solid var(--line);font-size:13px}
+td{border:1px solid var(--line);padding:8px 12px;vertical-align:top;line-height:1.55}
+.row-sign{font-weight:800;color:var(--primary);font-size:16px;text-align:center;width:34px}
+.note-warn{background:var(--warn-soft);border:1px solid var(--line);border-left:4px solid var(--warn);padding:12px 14px;border-radius:12px;font-size:14.5px}
+.note-ok{background:var(--ok-soft);border-left:4px solid var(--ok);padding:10px 13px;border-radius:10px;font-size:14.5px}
+.mistake{margin-top:16px;line-height:1.8}
+.sec-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.sec-emoji{font-size:34px;line-height:1}
+.sec-head>div{flex:1;min-width:150px}
+.kicker{font-size:11.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--mut);margin:0 0 2px;font-weight:700}
+.score-chip{background:var(--primary-soft);color:var(--primary-ink);font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.study-chip{background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:12px;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.scene-line{line-height:1.2}
+.scene-emoji{font-size:30px;letter-spacing:8px}
+.warm-list{display:grid;gap:10px}
+.warm-card{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:16px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--card);cursor:pointer;box-shadow:0 2px 10px rgba(32,36,46,.05);transition:border-color .15s,transform .12s}
+.warm-card:hover{border-color:var(--primary);transform:translateY(-1px)}
+.warm-emoji{font-size:28px;line-height:1.2;flex:none}
+.warm-body{display:block;flex:1;min-width:0}
+.warm-q{display:block;font-weight:600;font-size:15.5px}
+.warm-hint{display:block;font-size:12.5px;color:var(--mut);margin-top:4px}
+.warm-model{display:block;margin-top:10px}
+.warm-model .note-ok{display:block}
+.warm-turn{display:block;font-size:12.5px;color:var(--mut);margin-top:6px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;transition:border-color .15s,background .15s,transform .12s}
+.tile:hover{border-color:var(--primary);transform:translateY(-1px)}
+.tile-e{font-size:26px;line-height:1.2}
+.tile-w{font-weight:600;font-size:13.5px}
+.tile-s{font-size:11px;min-height:15px;color:var(--mut);font-weight:600}
+.tile.picked{border-color:var(--primary);background:var(--primary-soft)}
+.tile.hit{border-color:var(--ok);background:var(--ok-soft)}.tile.hit .tile-s{color:var(--ok)}
+.tile.miss{border-color:var(--warn);background:var(--warn-soft)}.tile.miss .tile-s{color:var(--warn)}
+.tile.fade{opacity:.55}
+.story-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.cast{color:var(--mut);font-size:13.5px;margin:6px 0 2px}
+.legend{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0;font-size:12px}
+.lg-tw{font-weight:800;border:1px dashed var(--line);padding:2px 10px;border-radius:999px}
+.lg-gh{color:var(--primary-ink);background:var(--primary-soft);padding:2px 10px;border-radius:999px;font-weight:600}
+.story{font-size:16px;line-height:1.9}
+.story p{margin:0 0 12px}
+.tw{font-weight:800}
+.gh{color:var(--primary-ink);background:var(--primary-soft);font-weight:600;padding:0 5px;border-radius:6px}
+.title-row{display:flex;align-items:center;gap:12px}
+.title-row>div{flex:1;min-width:0}
+.story-main-title{font-size:24px;margin:0;line-height:1.2}
+.part-badge{flex:none;background:var(--primary);color:var(--card);font-weight:800;font-size:12.5px;padding:4px 13px;border-radius:999px;letter-spacing:.3px}
+.part-qs{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.sms{display:block;margin:0 0 12px;padding:10px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--accent-soft);font-style:italic;font-size:15px;max-width:420px;box-shadow:0 2px 8px rgba(32,36,46,.06);animation:popOk .3s ease}
+.sms.me{background:var(--primary-soft);margin-left:auto}
+.sms-who{display:block;font-style:normal;font-size:10.5px;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px}
+.sms.me .sms-who{color:var(--primary-ink)}
+.tbc{display:inline-block;margin:12px 0 0;background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:13px;padding:5px 14px;border-radius:999px}
+.check-item{padding:14px 0;border-top:1px solid var(--line)}
+.check-item:first-child{border-top:none;padding-top:4px}
+.check-kind{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--mut);margin:0 0 2px;font-weight:700}
+.check-q{font-weight:600;margin:0 0 4px;font-size:15.5px}
+.opt-btn{display:block;width:100%;text-align:left;padding:11px 14px;margin-top:8px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;font-size:15px;transition:border-color .15s,background .15s}
+.opt-btn:hover:not(:disabled){border-color:var(--primary)}
+.opt-btn:disabled{cursor:default}
+.opt-btn.is-ok{background:var(--ok-soft);border-color:var(--ok);animation:popOk .3s ease}
+.opt-btn.is-warn{background:var(--warn-soft);border-color:var(--warn)}
+.opt-btn.is-dim{opacity:.55}
+.check-fb{margin-top:10px}
+.proof{background:var(--primary-soft);color:var(--primary-ink);padding:10px 12px;border-radius:10px;font-size:14px;margin:8px 0 0}
+.proof span{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;opacity:.8;font-weight:700}
+.footer-nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:60;box-shadow:0 -4px 16px rgba(32,36,46,.07)}
+.footer-inner{max-width:880px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.foot-score{font-size:12.5px;color:var(--mut);font-weight:700}
+.modal-overlay{position:fixed;inset:0;background:rgba(32,36,46,.5);z-index:100;display:flex;align-items:center;justify-content:center;padding:16px}
+.modal{background:var(--card);border-radius:var(--r);max-width:432px;width:100%;max-height:86vh;overflow-y:auto;padding:24px 22px;position:relative;box-shadow:0 20px 50px rgba(32,36,46,.3);animation:popOk .25s ease}
+.modal-open{overflow:hidden}
+.modal-close{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-size:14px;color:var(--mut);display:flex;align-items:center;justify-content:center;padding:0}
+.modal-close:hover{border-color:var(--primary);color:var(--primary)}
+.vc-visual{text-align:center;line-height:1.2}
+.vc-emoji{font-size:54px}
+.vc-wordrow{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px}
+.vc-word{font-size:24px;margin:0}
+.vc-arrow{color:var(--mut);font-weight:400}
+.vc-past{color:var(--primary-ink)}
+.vc-ipa{text-align:center;color:var(--mut);font-size:14.5px;margin:4px 0 2px}
+.vc-pos{text-align:center;margin:0 0 12px;font-size:12px;color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.vc-trans{text-align:center;margin-bottom:4px}
+.vc-ru{margin:8px 0 0;background:var(--primary-soft);color:var(--primary-ink);font-weight:600;padding:8px 12px;border-radius:10px;font-size:15px}
+.vc-label{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--mut);font-weight:700;margin:14px 0 4px}
+.vc-def{font-size:15px;margin:0}
+.vc-ex{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:9px 10px;margin-top:8px}
+.vc-ex p{margin:0;font-size:14.5px}
+.speak-btn{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--primary-soft);color:var(--primary);cursor:pointer;font-size:14px;display:inline-flex;align-items:center;justify-content:center;padding:0;transition:transform .1s;vertical-align:middle}
+.speak-btn:active{transform:scale(.9)}
+.vc-learn{display:flex;align-items:center;gap:9px;margin-top:16px;font-size:14.5px;font-weight:600;cursor:pointer}
+.vc-learn input{width:17px;height:17px;accent-color:var(--primary)}
+.task-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}
+.task-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--primary);color:var(--card);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.task-head h3{margin:0;flex:1;min-width:140px}
+.task-pts{font-size:11.5px;color:var(--mut);font-weight:700}
+.rule-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:12px}
+.rule-card{border:1.5px solid var(--line);border-radius:12px;padding:14px;background:var(--card)}
+.rule-title{font-size:19px;font-weight:800;color:var(--primary-ink);margin:0 0 2px}
+.rule-note{font-size:12px;color:var(--mut);margin:0 0 10px;font-weight:600}
+.verb-chip{display:flex;align-items:center;gap:6px;padding:6px 9px;border:1px solid var(--line);border-radius:9px;margin-top:6px;font-size:14px;background:var(--bg)}
+.verb-chip b{color:var(--primary-ink)}
+.verb-chip .speak-btn{width:28px;height:28px;font-size:12px;margin-left:auto}
+.sound-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.sound-col{border:1.5px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.sound-head{background:var(--primary-soft);color:var(--primary-ink);padding:8px 12px;font-weight:800;font-size:17px}
+.sound-head small{display:block;font-size:10.5px;font-weight:600;color:var(--mut)}
+.sound-body{padding:8px 10px}
+.flip-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.flip-card{border:1.5px solid var(--line);border-radius:12px;background:var(--card);padding:14px;text-align:center;cursor:pointer;transition:border-color .15s,transform .12s;min-height:118px}
+.flip-card:hover{border-color:var(--primary);transform:translateY(-1px)}
+.flip-front .ff-e{font-size:30px;display:block}
+.flip-front .ff-w{font-weight:800;font-size:18px;display:block;margin-top:4px}
+.flip-front .ff-h{font-size:11px;color:var(--mut);display:block;margin-top:4px}
+.flip-back{animation:popOk .3s ease}
+.flip-back .fb-w{font-weight:800;font-size:20px;color:var(--primary-ink);display:block}
+.flip-back .fb-ipa{font-size:13px;color:var(--mut);display:block;margin:2px 0 8px}
+.flip-tools{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.tray{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.sort-chip{padding:8px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);font-weight:700;font-size:14.5px;cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+.sort-chip:hover{border-color:var(--primary)}
+.sort-chip.selected{border-color:var(--accent);background:var(--accent-soft);color:var(--ink);transform:scale(1.05)}
+.buckets{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.bucket{border:1.5px dashed var(--line);border-radius:12px;background:var(--bg);padding:10px;cursor:pointer;text-align:center;transition:border-color .15s,background .15s;min-height:110px}
+.bucket:hover{border-color:var(--primary);background:var(--primary-soft)}
+.bucket-head{font-weight:800;font-size:16px;color:var(--primary-ink);display:block}
+.bucket-list{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-top:8px}
+.placed{font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;animation:popOk .3s ease}
+.placed.ok{background:var(--ok-soft);color:var(--ok);border:1px solid var(--ok)}
+.placed.warn{background:var(--warn-soft);color:var(--warn);border:1px solid var(--warn)}
+.fb-line{margin:10px 0 0;font-size:14px;font-weight:600;min-height:22px}
+.fb-line.ok{color:var(--ok)}
+.fb-line.warn{color:var(--warn)}
+.type-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 0;border-top:1px solid var(--line)}
+.type-row:first-child{border-top:none}
+.tr-e{font-size:22px;flex:none}
+.tr-w{font-weight:700;min-width:86px}
+.tr-w em{display:block;font-style:normal;font-size:11.5px;color:var(--mut);font-weight:600}
+.type-input{width:110px;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);font-size:14.5px}
+.type-input:focus{border-color:var(--primary);outline:none}
+.type-input.ok{border-color:var(--ok);background:var(--ok-soft)}
+.type-input.warn{border-color:var(--warn);background:var(--warn-soft)}
+.gap-fb{font-size:13px;font-weight:700;display:inline-flex;align-items:center;gap:6px}
+.gap-fb.ok{color:var(--ok)}
+.gap-fb.warn{color:var(--warn)}
+.gap-fb .speak-btn{width:26px;height:26px;font-size:11px}
+.conv-card{border:1.5px solid var(--line);border-radius:12px;padding:14px;margin-top:12px;background:var(--card)}
+.conv-title{font-size:12px;font-weight:800;color:var(--primary-ink);text-transform:uppercase;letter-spacing:.5px;margin:14px 0 8px}
+.conv-line{display:flex;gap:9px;margin-top:9px;align-items:flex-start;line-height:2}
+.sp-badge{flex:none;width:26px;height:26px;border-radius:50%;background:var(--primary-soft);color:var(--primary-ink);font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:3px}
+.conv-txt{flex:1;min-width:0;font-size:15px}
+.gap-opt{display:inline-block;padding:2px 11px;margin:0 2px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);font-size:13.5px;font-weight:700;cursor:pointer;transition:border-color .12s,background .12s}
+.gap-opt:hover:not(:disabled){border-color:var(--primary)}
+.gap-opt:disabled{cursor:default}
+.gap-opt.is-ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.gap-opt.is-warn{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
+.gap-opt.is-dim{opacity:.45}
+.model-inline{font-size:12.5px;font-weight:800;color:var(--warn);background:var(--warn-soft);border-radius:8px;padding:1px 8px;margin-left:4px;white-space:nowrap}
+.order-card{border:1.5px solid var(--line);border-radius:12px;padding:14px;margin-top:12px}
+.order-tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.5px;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 9px;margin-left:6px}
+.order-hint{font-size:13px;color:var(--mut);margin:2px 0 8px}
+.order-answer{display:flex;flex-wrap:wrap;gap:6px;min-height:44px;border:1.5px dashed var(--line);border-radius:10px;padding:7px;background:var(--bg);align-items:center}
+.order-answer.ok{border-color:var(--ok);background:var(--ok-soft)}
+.order-answer.warn{border-color:var(--warn);background:var(--warn-soft)}
+.order-empty{font-size:12px;color:var(--mut);padding-left:4px}
+.order-pool{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px;align-items:center}
+.word-chip{padding:6px 13px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);font-weight:700;font-size:14px;cursor:pointer;transition:border-color .12s,transform .1s}
+.word-chip:hover:not(:disabled){border-color:var(--primary);transform:translateY(-1px)}
+.word-chip:disabled{cursor:default}
+.word-chip.in-answer{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-ink)}
+.gap{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:3px 7px;margin:2px 3px;vertical-align:middle}
+.gap-input{width:88px;padding:5px 8px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);font-size:14px}
+.gap-input:focus{border-color:var(--primary);outline:none}
+.gap-input.ok{border-color:var(--ok);background:var(--ok-soft)}
+.gap-input.warn{border-color:var(--warn);background:var(--warn-soft)}
+.gap-badge{font-size:10px;font-weight:800;color:var(--primary-ink);background:var(--primary-soft);border-radius:6px;padding:1px 5px}
+.gap-verb{font-size:12px;color:var(--mut);font-style:italic}
+.gap-check{width:28px;height:28px;border-radius:8px;border:1.5px solid var(--line);background:var(--primary-soft);color:var(--primary);font-weight:800;cursor:pointer;font-size:13px;padding:0}
+.gap-check:disabled{opacity:.5;cursor:default}
+.demo-card{border:1.5px solid var(--line);border-radius:12px;padding:14px;margin-top:12px;background:var(--card)}
+.demo-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.wchip{padding:6px 13px;border-radius:10px;font-weight:700;font-size:14.5px;border:1.5px solid var(--line);animation:popOk .3s ease}
+.wchip.ws{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-ink)}
+.wchip.wa{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.wchip.wi{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.wchip.wq{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
+.demo-cap{font-size:12.5px;color:var(--mut);font-weight:600;margin:6px 0 0}
+.role-legend{display:flex;gap:6px;flex-wrap:wrap;font-size:11px;font-weight:700;margin-top:10px}
+.role-legend span{padding:2px 9px;border-radius:999px}
+.time-chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.time-chips span{background:var(--primary-soft);color:var(--primary-ink);font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
+.res-hero{text-align:center;padding:26px 20px}
+.donut-wrap{position:relative;width:150px;margin:0 auto 8px}
+.donut-txt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.donut-txt b{font-size:28px;color:var(--primary-ink);line-height:1.1}
+.donut-txt small{font-size:11px;color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+#donutFg{transition:stroke-dashoffset .9s ease}
+.res-big{font-size:17px;font-weight:800;margin:4px 0 2px}
+.tier{display:inline-block;background:var(--primary-soft);color:var(--primary-ink);font-weight:700;font-size:14px;padding:6px 16px;border-radius:999px;margin-top:6px}
+.bar-row{display:grid;grid-template-columns:118px 1fr 44px;gap:9px;align-items:center;padding:7px 0;font-size:13.5px}
+.bar-name{font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-track{display:block;height:9px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar-fill{display:block;height:100%;border-radius:99px;width:0;transition:width .8s ease}
+.bf1{background:var(--primary)}.bf2{background:var(--accent)}.bf3{background:var(--ok)}.bf4{background:var(--warn)}.bf5{background:var(--primary-ink)}.bf6{background:var(--ink)}
+.bar-val{font-weight:800;color:var(--mut);text-align:right;font-size:12.5px}
+.word-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.word-chips span{background:var(--ok-soft);color:var(--ok);border:1px solid var(--ok);font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
+.res-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.confetti-layer{position:fixed;inset:0;pointer-events:none;z-index:90;overflow:hidden}
+.confetti{position:absolute;top:-14px;width:8px;height:13px;border-radius:2px;animation:fall linear forwards}
+.cf1{background:var(--primary)}.cf2{background:var(--accent)}.cf3{background:var(--ok)}.cf4{background:var(--warn)}.cf5{background:var(--primary-ink)}.cf6{background:var(--mut)}
+.quiz-block{border:1.5px solid var(--line);border-radius:12px;padding:12px;margin-top:12px;background:var(--card)}
+.quiz-head{display:flex;gap:9px;align-items:flex-start}
+.quiz-letter{flex:none;width:26px;height:26px;border-radius:50%;background:var(--primary-soft);color:var(--primary-ink);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.quiz-letter.ok{background:var(--ok-soft);color:var(--ok)}
+.quiz-letter.warn{background:var(--warn-soft);color:var(--warn)}
+.quiz-prompt{flex:1;min-width:0;font-weight:600;font-size:14.5px;margin:0}
+.quiz-need{flex:none;font-size:11px;font-weight:800;color:var(--mut);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-top:2px;white-space:nowrap}
+.quiz-bank{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px}
+.qchip{padding:6px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);font-weight:600;font-size:13.5px;cursor:pointer;transition:border-color .12s,background .12s,transform .1s}
+.qchip:hover:not(:disabled){border-color:var(--primary);transform:translateY(-1px)}
+.qchip:disabled{cursor:default}
+.qchip.picked{border-color:var(--accent);background:var(--accent-soft)}
+.qchip.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);animation:popOk .3s ease}
+.qchip.warn{border-color:var(--warn);background:var(--warn-soft);color:var(--warn)}
+.qchip.reveal{border-style:dashed;border-color:var(--ok);color:var(--ok);background:var(--card)}
+.match-grid{display:grid;grid-template-columns:minmax(104px,1fr) 1.4fr;gap:10px;margin-top:12px;align-items:start}
+.mbase{display:block;width:100%;text-align:left;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);font-weight:700;font-size:14.5px;cursor:pointer;margin-top:6px;transition:border-color .12s,background .12s}
+.mbase:first-child{margin-top:0}
+.mbase:hover:not(:disabled){border-color:var(--primary)}
+.mbase:disabled{cursor:default}
+.mbase.sel{border-color:var(--accent);background:var(--accent-soft)}
+.mbase.ok{border-color:var(--ok);background:var(--ok-soft)}
+.mbase.warn{border-color:var(--warn);background:var(--warn-soft)}
+.mres{font-weight:800;font-size:13px;color:var(--primary-ink)}
+.mbase.ok .mres{color:var(--ok)}
+.mbase.warn .mres{color:var(--warn)}
+.match-pool{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;background:var(--bg);border:1.5px dashed var(--line);border-radius:12px;padding:10px;min-height:120px}
+.mpast{padding:7px 12px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);font-weight:700;font-size:13.5px;cursor:pointer;transition:border-color .12s,transform .1s}
+.mpast:hover{border-color:var(--primary);transform:translateY(-1px)}
+.fb-line .speak-btn{width:28px;height:28px;font-size:12px;margin-left:6px}
+.stack{display:grid;gap:16px}
+.audio-badge{flex:none;background:var(--primary-soft);color:var(--primary-ink);font-weight:800;font-size:13px;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.g6-instr{font-size:14px;font-weight:600;margin:2px 0 10px}
+.ex-cell{display:flex;gap:8px;align-items:center;font-size:14.5px;line-height:1.5}
+.ex-cell .speak-btn{width:28px;height:28px;font-size:12px}
+.hl{color:var(--primary-ink);font-weight:800}
+.ed{color:var(--accent);font-weight:800}
+.g6-rule{margin-top:12px}
+.cinema{background:var(--ink);color:var(--card);border-radius:12px;padding:22px 20px 16px;min-height:190px;position:relative;overflow:hidden;border:1.5px solid var(--primary-ink);box-shadow:0 10px 30px rgba(32,36,46,.35)}
+.cinema::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at 50% -40px,rgba(90,91,216,.35),transparent 70%);pointer-events:none}
+.cinema-idle{position:relative;text-align:center;padding:26px 8px}
+.cinema-idle .big{font-size:44px;display:block;margin-bottom:8px}
+.cinema-lines{position:relative}
+.cline{margin:0 0 10px;font-size:15.5px;line-height:1.6;animation:fadeUp .5s ease both}
+.cline.punch{color:var(--accent);font-weight:700}
+.cinema-dots{display:flex;gap:6px;justify-content:center;margin-top:12px;position:relative}
+.cdot{width:8px;height:8px;border-radius:50%;background:var(--mut);transition:background .3s,transform .3s}
+.cdot.on{background:var(--accent);transform:scale(1.25)}
+.note-ok .speak-btn{width:28px;height:28px;font-size:12px;margin-right:6px}
+#opinionBox h4{margin-top:16px}
+.p-row{border:1.5px solid var(--line);border-radius:12px;padding:12px;margin-top:10px;background:var(--card)}
+.p-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.p-prompt{flex:1;min-width:140px;font-weight:600;font-size:14.5px}
+.pmode{flex:none;width:30px;height:30px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);font-weight:800;cursor:pointer}
+.pmode.on{background:var(--primary);border-color:var(--primary);color:var(--card)}
+.pmode:disabled{cursor:default;opacity:.7}
+.p-line{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.p-input{flex:1;min-width:160px;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);font-size:14.5px}
+.p-input.wide{min-width:220px}
+.p-input:focus{border-color:var(--primary);outline:none}
+.p-input.ok{border-color:var(--ok);background:var(--ok-soft)}
+.p-input.warn{border-color:var(--warn);background:var(--warn-soft)}
+.p-row .gap-fb{margin-top:6px}
+.s-row{border:1.5px solid var(--line);border-radius:12px;padding:12px;margin-top:10px;background:var(--card)}
+.s-row .gap-fb{margin-top:6px}
+.write-area{width:100%;min-height:120px;padding:12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);font-size:15px;line-height:1.6;resize:vertical}
+.write-area:focus{border-color:var(--primary);outline:none}
+.enter{animation:fadeUp .4s ease both}
+.shake{animation:shake .4s ease}
+.speaking{animation:pulse 1.1s ease infinite}
+.bump{animation:popOk .35s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+@keyframes popOk{0%{transform:scale(.96)}60%{transform:scale(1.02)}100%{transform:scale(1)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(90,91,216,.35)}50%{box-shadow:0 0 0 6px rgba(90,91,216,0)}}
+@keyframes fall{to{transform:translateY(106vh) rotate(560deg)}}
+@media(min-width:640px){.hero{padding:32px 30px}.btn-cta{width:auto;min-width:280px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hidden{display:none!important}
+.sb-media{display:block;width:100%;max-width:760px;margin:10px 0}.sb-media:is(img,video){height:auto;border-radius:12px}
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <div class="head-top">
+      <span class="brand">🚆 Strangers on a train</span>
+      <button type="button" class="sound-btn" id="soundBtn" aria-pressed="true">🔊 Sound on</button>
+    </div>
+    <div class="head-label"><span id="secLabel">Intro • 1/10</span><span class="lvl">A2 · Unit 12A</span></div>
+    <div class="progress" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+    <nav class="rail" id="rail" aria-label="Lesson sections"></nav>
+  </div>
+</header>
+<main id="lessonMain">
+
+<section class="lesson-section" id="sec-1" aria-labelledby="heroTitle">
+  <div class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-flex">
+      <div class="hero-copy">
+        <div class="badge-row"><span class="badge">Level: A2</span><span class="badge">Unit 12A</span></div>
+        <h1 id="heroTitle">Strangers on a train</h1>
+        <p class="hero-sub">Past simple: regular and irregular verbs</p>
+      </div>
+      <div class="hero-visual" id="heroVisual" aria-hidden="true"></div>
+    </div>
+    <div class="hero-chips" id="heroChips" aria-hidden="true"></div>
+  </div>
+  <div class="desc-box">In this lesson you'll learn how to use <b>the past simple</b> (regular and irregular verbs). You'll also talk about <b>journeys and meeting new people</b>.</div>
+  <div class="card">
+    <h2 class="h-sm">By the end of this lesson you can…</h2>
+    <ul class="goals" id="goalsList"></ul>
+  </div>
+  <div class="card">
+    <div class="tabs" role="tablist" aria-label="Language">
+      <button type="button" class="tab-btn active" data-tab="wordlist" role="tab" aria-selected="true">Wordlist</button>
+      <button type="button" class="tab-btn" data-tab="grammar" role="tab" aria-selected="false">Grammar</button>
+    </div>
+    <div id="panel-wordlist" class="tab-panel" role="tabpanel">
+      <div class="wl-grid" id="wlGrid"></div>
+      <button type="button" class="btn-ghost btn-small" id="wlToggle" aria-expanded="false">Show full list</button>
+      <p class="hint">Tap a word to open its card. Tick "I'm learning this word" to get a ✓ badge.</p>
+    </div>
+    <div id="panel-grammar" class="tab-panel hidden" role="tabpanel"></div>
+  </div>
+  <button type="button" class="btn-primary btn-cta" id="startBtn">Start lesson →</button>
+</section>
+
+<section class="lesson-section hidden" id="sec-2" aria-label="Warm-up">
+  <div class="sec-head"><span class="sec-emoji" id="warmEmoji" aria-hidden="true"></span><div><p class="kicker">Section 2 of 10</p><h2>Warm-up</h2></div><span class="study-chip">Not scored</span></div>
+  <div class="note-warn" id="warmInstr"></div>
+  <div class="scene-line" id="warmScene" aria-hidden="true"></div>
+  <div class="warm-list" id="warmList"></div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">Q</span><h3>Verbs Quiz 🧩</h3><span class="task-pts">Diagnostic · no points</span></div>
+    <div class="note-warn">What do you already know about past forms? Answer every question below — you'll see the result straight away.</div>
+    <p class="conv-title" style="margin-top:14px">1 · Regular verbs</p>
+    <p class="hint" style="margin:0">Look at the regular verbs and answer the questions.</p>
+    <div id="quizBlocks"></div>
+    <p class="fb-line" id="quizSum" aria-live="polite"></p>
+    <p class="conv-title" style="margin-top:18px">2 · Irregular verbs</p>
+    <p class="hint" style="margin:0">Match the past simple of the irregular verbs to the verbs. Tap a verb on the left, then tap its past simple on the right.</p>
+    <div class="match-grid"><div id="matchBase"></div><div class="match-pool" id="matchPool"></div></div>
+    <p class="fb-line" id="quizFb2" aria-live="polite"></p>
+    <p><b>12.1</b> Listen and repeat the verbs in the past tense.</p>
+    <audio class="sb-media" controls preload="none" src="./assets/audio/vers2/EF_5e_Beginner_SB_12.01.mp3" aria-label="Track 12.1"></audio>
+    <p><b>12.2</b> Cover the quiz. Listen and say the past form.</p>
+    <audio class="sb-media" controls preload="none" src="./assets/audio/vers2/EF_5e_Beginner_SB_12.02.mp3" aria-label="Track 12.2"></audio>
+    <button type="button" class="btn-ghost btn-small" id="quizReset" style="margin-top:10px">↺ Reset quiz</button>
+  </div>
+</section>
+
+<section class="lesson-section hidden" id="sec-3" aria-label="Lead-in">
+  <div class="sec-head"><span class="sec-emoji" id="leadEmoji" aria-hidden="true"></span><div><p class="kicker">Section 3 of 10</p><h2>Lead-in</h2></div><span class="score-chip" id="scoreChip3">Score: 0/16</span></div>
+  <div class="card">
+    <div class="title-row"><span class="sec-emoji" aria-hidden="true">🚆</span><div><h3 class="story-main-title">Strangers on a train</h3><p class="cast" id="storyCast"></p></div></div>
+    <div class="legend"><span class="lg-tw">bold = new verbs</span><span class="lg-gh">purple = past simple</span></div>
+  </div>
+  <div class="note-warn">
+    <b>Read the title of the story</b> and tap 3 words you expect in the story.
+    <div class="tiles" id="predTiles"></div>
+    <p class="hint" id="predMsg" aria-live="polite"></p>
+    <button type="button" class="btn-ghost btn-small hidden" id="predReset">Try again ↺</button>
+  </div>
+  <div class="card part-card">
+    <div class="story-top"><span class="part-badge">Part 1</span><div class="scene-line" id="sceneP1" aria-hidden="true"></div><button type="button" class="btn-ghost btn-small" id="listenP1">🔊 Listen</button></div>
+    <img class="sb-media" loading="lazy" src="./assets/photos/stranger_on_train1.png" alt="David sees Olivia through the train window">
+    <p><b>12.3</b> Read and listen to Part 1.</p>
+    <audio class="sb-media" controls preload="none" src="./assets/audio/vers2/EF_5e_Beginner_SB_12.03.mp3" aria-label="Track 12.3"></audio>
+    <div class="story" id="partBody1"></div>
+    <div class="part-qs"><p class="conv-title">Questions 1–4</p><div id="qList1"></div></div>
+  </div>
+  <div class="card part-card">
+    <div class="story-top"><span class="part-badge">Part 2</span><div class="scene-line" id="sceneP2" aria-hidden="true"></div><button type="button" class="btn-ghost btn-small" id="listenP2">🔊 Listen</button></div>
+    <img class="sb-media" loading="lazy" src="./assets/photos/stranger_on_train2.png" alt="David and Olivia have coffee">
+    <p><b>12.4</b> Read and listen to Part 2.</p>
+    <audio class="sb-media" controls preload="none" src="./assets/audio/vers2/EF_5e_Beginner_SB_12.04.mp3" aria-label="Track 12.4"></audio>
+    <div class="story" id="partBody2"></div>
+    <div class="part-qs"><p class="conv-title">Questions 5–8</p><div id="qList2"></div></div>
+  </div>
+  <div class="card part-card">
+    <div class="story-top"><span class="part-badge">Part 3</span><div class="scene-line" id="sceneP3" aria-hidden="true"></div><button type="button" class="btn-ghost btn-small" id="listenP3">🔊 Listen</button></div>
+    <video class="sb-media" controls playsinline preload="none" poster="./assets/photos/stranger_on_train3.png" src="./assets/video/strangers_on_train3.mp4" aria-label="Part 3 video"></video>
+    <div class="story" id="partBody3"></div>
+    <div class="part-qs"><p class="conv-title">Questions 9–12</p><div id="qList3"></div></div>
+  </div>
+  <div class="card part-card">
+    <div class="story-top"><span class="part-badge">Part 4</span><div class="scene-line" id="sceneP4" aria-hidden="true"></div><button type="button" class="btn-ghost btn-small" id="listenP4">🔊 Listen</button></div>
+    <video class="sb-media" controls playsinline preload="none" poster="./assets/photos/stranger_on_train4.png" src="./assets/video/strangers_on_train4.mp4" aria-label="Part 4 video"></video>
+    <div class="story" id="partBody4"></div>
+    <div class="part-qs">
+      <p class="conv-title">Questions 13–17</p>
+      <div id="qList4"></div>
+      <div class="check-item" id="q17block">
+        <p class="check-kind">Question 17 · Your prediction · no points</p>
+        <p class="check-q">Why do you think Olivia didn't come to the concert?</p>
+        <div id="q17opts"></div>
+        <div class="check-fb hidden" id="q17fb" aria-live="polite"></div>
+      </div>
+      <p class="tbc">To be continued… 👀</p>
+    </div>
+  </div>
+  <div class="card">
+    <div class="task-head"><span class="part-badge">Part 5</span><h3>The ending 🎬</h3><span class="task-pts">Watch &amp; react · no points</span></div>
+    <video class="sb-media" controls playsinline preload="none" src="./assets/video/strangers_on_train5.mp4" aria-label="Part 5 video"></video>
+    <div class="cinema">
+      <div class="cinema-idle" id="cinemaIdle"><span class="big" aria-hidden="true">🎬</span>The story isn't finished…<br><b>Watch the ending.</b></div>
+      <div class="cinema-lines" id="cinemaLines"></div>
+      <div class="cinema-dots" id="cinemaDots" aria-hidden="true"></div>
+    </div>
+    <div class="res-actions">
+      <button type="button" class="btn-primary" id="watchBtn">▶ Watch the ending</button>
+      <button type="button" class="btn-ghost hidden" id="watchAgainBtn">↺ Watch again</button>
+      <button type="button" class="btn-ghost hidden" id="endingListenBtn">🔊 Listen again</button>
+    </div>
+    <div class="hidden" id="opinionBox">
+      <h4>What do you think?</h4>
+      <p class="check-q">Do you think it was a good ending?</p>
+      <div id="opinionOpts"></div>
+      <div class="check-fb hidden" id="opinionFb" aria-live="polite"></div>
+      <p class="hint">🎤 Say why: "I think it was / wasn't a good ending because…"</p>
+    </div>
+  </div>
+</section>
+
+<section class="lesson-section hidden" id="sec-4" aria-label="Vocabulary">
+  <div class="sec-head"><span class="sec-emoji" id="vocEmoji" aria-hidden="true"></span><div><p class="kicker">Section 4 of 10</p><h2>Vocabulary</h2></div><span class="study-chip">Study · no points</span></div>
+  <div class="note-warn"><b>Regular verbs</b> make the past with <b>-ed</b>. There are three small spelling rules — tap 🔊 to hear each past form.</div>
+  <div class="card">
+    <h3>Spelling rules</h3>
+    <div class="rule-grid" id="spellGrid"></div>
+  </div>
+  <div class="card">
+    <div class="task-head"><h3>Three sounds of -ed</h3><button type="button" class="btn-ghost btn-small" id="edDemoBtn">🔊 Hear the difference</button></div>
+    <p class="hint" style="margin:0">The -ed ending is never /ed/! It is /t/, /d/ or /ɪd/.</p>
+    <div class="sound-cols" id="soundCols"></div>
+  </div>
+  <div class="card">
+    <h3>Irregular verbs — tap to flip</h3>
+    <p class="hint" style="margin:0 0 4px">These 8 verbs don't take -ed. Learn them by heart!</p>
+    <div class="flip-grid" id="flipGrid"></div>
+    <div class="flip-tools">
+      <button type="button" class="btn-ghost btn-small" id="flipAllBtn">Reveal all</button>
+      <button type="button" class="btn-ghost btn-small" id="flipHideBtn">Hide all</button>
+    </div>
+  </div>
+</section>
+
+<section class="lesson-section hidden" id="sec-5" aria-label="Vocabulary practice">
+  <div class="sec-head"><span class="sec-emoji" id="vpEmoji" aria-hidden="true"></span><div><p class="kicker">Section 5 of 10</p><h2>Vocabulary practice</h2></div><span class="score-chip" id="s5chip">Score: 0/19</span></div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">A</span><h3>Sound sort</h3><span class="task-pts">8 points</span></div>
+    <div class="note-warn">Tap a verb, then tap the box with its -ed sound.</div>
+    <div class="tray" id="sortTray"></div>
+    <div class="buckets">
+      <button type="button" class="bucket" data-bucket="t"><span class="bucket-head">/t/</span><span class="bucket-list" id="bkt-t"></span></button>
+      <button type="button" class="bucket" data-bucket="d"><span class="bucket-head">/d/</span><span class="bucket-list" id="bkt-d"></span></button>
+      <button type="button" class="bucket" data-bucket="id"><span class="bucket-head">/ɪd/</span><span class="bucket-list" id="bkt-id"></span></button>
+    </div>
+    <p class="fb-line" id="sortFb" aria-live="polite"></p>
+  </div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">B</span><h3>Write the past</h3><span class="task-pts">8 points</span></div>
+    <div class="note-warn">Write the past simple of each irregular verb, then press Check.</div>
+    <div id="typedList" style="margin-top:10px"></div>
+    <p class="fb-line" id="typedDone" aria-live="polite"></p>
+  </div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">C</span><h3>Spelling check</h3><span class="task-pts">3 points</span></div>
+    <div id="spellList"></div>
+  </div>
+</section>
+
+<section class="lesson-section hidden" id="sec-6" aria-label="Grammar">
+  <div class="sec-head"><span class="sec-emoji" id="grEmoji" aria-hidden="true"></span><div><p class="kicker">Section 6 of 10</p><h2>Grammar</h2></div><span class="study-chip">Study · no points</span></div>
+  <div class="stack" id="g6Blocks"></div>
+  <div class="card">
+    <h3>Word-order lab</h3>
+    <div class="role-legend"><span class="wchip wq">Qu = question word</span><span class="wchip wa">A = auxiliary</span><span class="wchip ws">S = subject</span><span class="wchip wi">I = infinitive</span></div>
+    <div class="demo-card">
+      <div class="demo-chips" id="demo1Chips"></div>
+      <button type="button" class="btn-ghost btn-small" id="demo1Btn">Make a question ⇄</button>
+      <p class="demo-cap" id="demo1Cap"></p>
+    </div>
+    <div class="demo-card">
+      <div class="demo-chips" id="demo2Chips"></div>
+      <button type="button" class="btn-ghost btn-small" id="demo2Btn">Ask about the time ⇄</button>
+      <p class="demo-cap" id="demo2Cap"></p>
+    </div>
+    <h4>Finished past time → past simple</h4>
+    <div class="time-chips"><span>yesterday</span><span>last night</span><span>last week</span><span>two days ago</span><span>in 2015</span></div>
+    <div class="note-warn mistake"><b>Common mistake:</b><br>✗ Did you went out? → ✓ Did you <b>go</b> out?<br>✗ I didn't saw her. → ✓ I didn't <b>see</b> her.</div>
+  </div>
+</section>
+
+<section class="lesson-section hidden" id="sec-7" aria-label="Grammar practice">
+  <div class="sec-head"><span class="sec-emoji" id="gpEmoji" aria-hidden="true"></span><div><p class="kicker">Section 7 of 10</p><h2>Grammar practice</h2></div><span class="score-chip" id="s7chip">Score: 0/49</span></div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">A</span><h3>Choose the correct form</h3><span class="task-pts">13 points</span></div>
+    <div class="note-warn">Read the conversations and tap the correct form in each pair.</div>
+    <div id="convList"></div>
+    <p><b>12.5</b> Listen and check.</p>
+    <audio class="sb-media" controls preload="none" src="./assets/audio/vers2/EF_5e_Beginner_SB_12.05.mp3" aria-label="Track 12.5"></audio>
+  </div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">B</span><h3>Build the question</h3><span class="task-pts">2 points</span></div>
+    <div class="note-warn">Tap the words in the right order. Tap a placed word to send it back.</div>
+    <div id="orderList"></div>
+  </div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">C</span><h3>Transform the sentence</h3><span class="task-pts">6 points</span></div>
+    <div class="note-warn">Read the sentence and tap the correct transformation. Watch out for the classic mistakes!</div>
+    <div id="transList"></div>
+  </div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">D</span><h3>Story: A holiday in Italy 🍦</h3><span class="task-pts">28 points</span></div>
+    <div class="note-warn">Complete the story with the verbs in brackets in the past simple +, – or ?.</div>
+    <div class="story" id="story7Body" style="margin-top:12px"></div>
+    <p class="fb-line" id="story7Done" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="lesson-section hidden" id="sec-8" aria-label="Production">
+  <div class="sec-head"><span class="sec-emoji" id="prEmoji" aria-hidden="true"></span><div><p class="kicker">Section 8 of 10</p><h2>Production</h2></div><span class="study-chip">Speaking &amp; writing · not scored</span></div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">A</span><h3>Tell your story 🎤</h3><span class="task-pts">Speaking</span></div>
+    <p style="font-size:15px">Think about <b>your last holiday</b>. Answer aloud:</p>
+    <ul class="goals">
+      <li>Where did you go? Who did you go with?</li>
+      <li>What did you do every day?</li>
+      <li>Did you like it? Why?</li>
+    </ul>
+    <div class="res-actions">
+      <button type="button" class="btn-ghost btn-small" id="modelStoryBtn">Tap to see a model story</button>
+      <button type="button" class="btn-ghost btn-small" id="modelStoryListen">🔊 Listen</button>
+    </div>
+    <div class="note-ok hidden" id="modelStoryBox" style="margin-top:12px"></div>
+    <p class="hint">🎤 Your turn — speak for 30 seconds. Use five past verbs!</p>
+  </div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">B</span><h3>Write your story ✍️</h3><span class="task-pts">Writing</span></div>
+    <div class="note-warn">Write 5–6 sentences about your last holiday. Use the past simple (+, – and ?).</div>
+    <textarea class="write-area" id="writeBox" placeholder="Last summer I went to…"></textarea>
+    <div class="res-actions">
+      <button type="button" class="btn-ghost btn-small" id="writeCompareBtn">Compare with a model</button>
+    </div>
+    <div class="note-ok hidden" id="writeModelBox" style="margin-top:12px"></div>
+    <p class="hint">Check: Did you use went / saw / bought / didn't / Did you…?</p>
+  </div>
+</section>
+
+<section class="lesson-section hidden" id="sec-9" aria-label="World facts">
+  <div class="sec-head"><span class="sec-emoji" id="wfEmoji" aria-hidden="true"></span><div><p class="kicker">Section 9 of 10</p><h2>World facts</h2></div><span class="score-chip" id="s9chip">Score: 0/4</span></div>
+  <div class="note-warn"><b>Fact or fiction?</b> Read each sentence about trains and tap True or False.</div>
+  <div class="card"><div id="factList"></div></div>
+  <div class="card">
+    <h3>Talk about it 🎤</h3>
+    <p style="font-size:15px;margin:0">Did you travel on a train last year? Where did you go? What did you see from the window?</p>
+  </div>
+</section>
+
+<section class="lesson-section hidden" id="sec-10" aria-label="Results and extra practice">
+  <div class="sec-head"><span class="sec-emoji" id="rsEmoji" aria-hidden="true"></span><div><p class="kicker">Section 10 of 10</p><h2>Results &amp; extra practice</h2></div><span class="score-chip" id="s10chip">Score: 0/6</span></div>
+  <div class="card res-hero">
+    <div class="donut-wrap">
+      <svg viewBox="0 0 120 120" width="150" height="150" aria-hidden="true">
+        <circle cx="60" cy="60" r="52" fill="none" stroke="var(--line)" stroke-width="12"></circle>
+        <circle id="donutFg" cx="60" cy="60" r="52" fill="none" stroke="var(--primary)" stroke-width="12" stroke-linecap="round" stroke-dasharray="326.73" stroke-dashoffset="326.73" transform="rotate(-90 60 60)"></circle>
+      </svg>
+      <div class="donut-txt"><b id="resPct">0%</b><small>complete</small></div>
+    </div>
+    <p class="res-big"><span id="resEarned">0</span> / <span id="resMax">94</span> points</p>
+    <span class="tier" id="tierMsg">Let's go!</span>
+  </div>
+  <div class="card">
+    <h3>Your sections</h3>
+    <div id="resBars"></div>
+    <p class="hint">Warm-up, Vocabulary, Grammar and Production are study sections — no points.</p>
+  </div>
+  <div class="card">
+    <h3>Your study list</h3>
+    <p class="hint" style="margin:0" id="resWordsHint">Tick "I'm learning this word" in the Wordlist to build your list.</p>
+    <div class="word-chips" id="resWords"></div>
+  </div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">★</span><h3>Mixed challenge</h3><span class="task-pts">6 bonus points</span></div>
+    <div class="note-warn">Six quick questions. First answer counts!</div>
+    <div id="bonusList"></div>
+  </div>
+  <div class="card">
+    <div class="task-head"><span class="task-num">📚</span><h3>Homework</h3><span class="score-chip" id="hwChip">Done 0/66</span></div>
+    <div class="note-warn">Take these home! Self-check with the ✓ button — no points, just practice.</div>
+    <h4>1 · Vocabulary — irregular verbs</h4>
+    <p class="conv-title">a · Write the past simple form</p>
+    <div id="hw1aList"></div>
+    <p class="conv-title">b · Write + or – sentences about you</p>
+    <div id="hw1bList"></div>
+    <h4>2 · Pronunciation — put the words in the chart</h4>
+    <div class="tray" id="sort2Tray"></div>
+    <div class="buckets">
+      <button type="button" class="bucket" data-b2="horse"><span class="bucket-head">🐴 /ː/</span><span class="bucket-list" id="hwb-horse"></span></button>
+      <button type="button" class="bucket" data-b2="phone"><span class="bucket-head">📞 /əʊ/</span><span class="bucket-list" id="hwb-phone"></span></button>
+      <button type="button" class="bucket" data-b2="egg"><span class="bucket-head">🥚 /e/</span><span class="bucket-list" id="hwb-egg"></span></button>
+    </div>
+    <p class="fb-line" id="sort2Fb" aria-live="polite"></p>
+    <h4>3 · Grammar — past simple</h4>
+    <p class="conv-title">a · Write the past simple form</p>
+    <div id="hw3aList"></div>
+    <p class="conv-title">b · Complete the sentences (a verb from a)</p>
+    <div class="story" id="hw3bBody"></div>
+    <p class="conv-title">c · Write sentences and questions</p>
+    <div id="hw3cList"></div>
+    <p class="conv-title">d · Complete the conversation</p>
+    <div class="story" id="hw3dBody"></div>
+    <h4>4 · Words and phrases to learn</h4>
+    <div class="story" id="hw4Body"></div>
+  </div>
+  <div class="card">
+    <h3>What next?</h3>
+    <div class="res-actions">
+      <button type="button" class="btn-primary" id="restartBtn">↺ Restart lesson</button>
+      <button type="button" class="btn-ghost" id="downloadBtn">⬇ Download results</button>
+    </div>
+    <p class="hint">Restart keeps your study list and gives you a new mixed challenge.</p>
+  </div>
+</section>
+
+</main>
+<footer class="footer-nav hidden" id="footerNav">
+  <div class="footer-inner">
+    <button type="button" class="btn-ghost" id="backBtn">← Back</button>
+    <span class="foot-score" id="footScore">Score 0/94</span>
+    <button type="button" class="btn-primary" id="nextBtn">Next →</button>
+  </div>
+</footer>
+<div class="modal-overlay hidden" id="vocabModal" role="dialog" aria-modal="true" aria-labelledby="vcWord">
+  <div class="modal" id="modalCard">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Close card">✕</button>
+    <div class="vc-visual" id="vcVisual" aria-hidden="true"></div>
+    <div class="vc-wordrow">
+      <h3 class="vc-word" id="vcWord"></h3>
+      <button type="button" class="speak-btn" id="vcSpeak" data-speak aria-label="Listen to the word">🔊</button>
+    </div>
+    <p class="vc-ipa" id="vcIpa"></p>
+    <p class="vc-pos" id="vcPos"></p>
+    <div class="vc-trans">
+      <button type="button" class="btn-ghost btn-small" id="vcTransBtn">View translation</button>
+      <p class="vc-ru hidden" id="vcRu"></p>
+    </div>
+    <p class="vc-label">Meaning</p>
+    <p class="vc-def" id="vcDef"></p>
+    <p class="vc-label">Examples</p>
+    <div id="vcEx"></div>
+    <label class="vc-learn"><input type="checkbox" id="vcLearn"> I'm learning this word</label>
+  </div>
+</div>
+<div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+<noscript><p style="padding:20px;text-align:center">This lesson needs JavaScript to run.</p></noscript>
+<script>
+"use strict";
+(function(){
+const IMG={};
+const AUDIO={};
+const E={train:"\u{1F686}",station:"\u{1F689}",coffee:"\u2615",music:"\u{1F3B5}",phones:"\u{1F3A7}",kcase:"\u{1F9F3}",window:"\u{1FA9F}",woman:"\u{1F469}",person:"\u{1F9D1}",eyes:"\u{1F440}",q:"\u2753",door:"\u{1F6AA}",play:"\u25B6\uFE0F",stopSign:"\u{1F6D1}",chat:"\u{1F4AC}",hour:"\u23F3",cart:"\u{1F6D2}",say:"\u{1F5E3}\uFE0F",eye:"\u{1F441}\uFE0F",post:"\u{1F4EE}",chair:"\u{1FA91}",tell:"\u{1F5E8}\uFE0F",write:"\u270D\uFE0F",books:"\u{1F4DA}",pencil:"\u270F\uFE0F",ruler:"\u{1F4D0}",check:"\u2705",globe:"\u{1F30D}",cup:"\u{1F3C6}",sound:"\u{1F50A}",mute:"\u{1F507}",stop:"\u23F9\uFE0F",mic:"\u{1F3A4}",bus:"\u{1F68C}",hands:"\u{1F91D}",snow:"\u2744\uFE0F",dog:"\u{1F436}",hosp:"\u{1F3E5}",down:"\u{1F447}",book:"\u{1F4D6}",loco:"\u{1F682}",bullet:"\u{1F685}",metro:"\u{1F687}",magnet:"\u{1F9F2}",party:"\u{1F389}",strong:"\u{1F4AA}",seed:"\u{1F331}",chart:"\u{1F4CA}",ice:"\u{1F366}",phone:"\u{1F4F1}",car:"\u{1F697}",ticket:"\u{1F3AB}",violin:"\u{1F3BB}",angry:"\u{1F620}",bulb:"\u{1F4A1}",clock:"\u{1F570}\uFE0F",city:"\u{1F3D9}\uFE0F",watch:"\u231A",cinema:"\u{1F3AC}",pause:"\u23F8\uFE0F",up:"\u{1F44D}",thumbDown:"\u{1F44E}",think:"\u{1F914}"};
+const SECTIONS=[
+{n:1,name:"Intro",emoji:E.train},{n:2,name:"Warm-up",emoji:E.hands},{n:3,name:"Lead-in",emoji:E.book},
+{n:4,name:"Vocabulary",emoji:E.books},{n:5,name:"Vocabulary practice",emoji:E.pencil},{n:6,name:"Grammar",emoji:E.ruler},
+{n:7,name:"Grammar practice",emoji:E.check},{n:8,name:"Production",emoji:E.say},{n:9,name:"World facts",emoji:E.globe},{n:10,name:"Results & extra practice",emoji:E.cup}];
+const WORDS=[
+{id:"arrive",past:"arrived",type:"regular",ipa:"/əˈraɪv/",ipaPast:"/əˈraɪvd/",ru:"прибывать, приезжать",emoji:E.station,def:"to come to a place",ex:["The train arrived at six o'clock.","We arrived in London yesterday."]},
+{id:"ask",past:"asked",type:"regular",ipa:"/ɑːsk/",ipaPast:"/ɑːskt/",ru:"спрашивать",emoji:E.q,def:"to say a question to someone",ex:["She asked me about my job.","I asked the way to the station."]},
+{id:"look",past:"looked",type:"regular",ipa:"/lʊk/",ipaPast:"/lʊkt/",ru:"смотреть",emoji:E.eyes,def:"to use your eyes to see something",ex:["He looked out of the window.","I looked at the map."]},
+{id:"open",past:"opened",type:"regular",ipa:"/ˈəʊpən/",ipaPast:"/ˈəʊpənd/",ru:"открывать",emoji:E.door,def:"to make something not closed",ex:["She opened the door.","He opened his eyes."]},
+{id:"start",past:"started",type:"regular",ipa:"/stɑːt/",ipaPast:"/ˈstɑːtɪd/",ru:"начинать",emoji:E.play,def:"to begin to do something",ex:["The film started at seven o'clock.","David started to listen to music."]},
+{id:"stop",past:"stopped",type:"regular",ipa:"/stɒp/",ipaPast:"/stɒpt/",ru:"останавливаться",emoji:E.stopSign,def:"to not move or work any more",ex:["The bus stopped near the park.","The rain stopped in the morning."]},
+{id:"talk",past:"talked",type:"regular",ipa:"/tɔːk/",ipaPast:"/tɔːkt/",ru:"разговаривать",emoji:E.chat,def:"to say things to another person",ex:["We talked about music.","They talked for an hour."]},
+{id:"wait",past:"waited",type:"regular",ipa:"/weɪt/",ipaPast:"/ˈweɪtɪd/",ru:"ждать",emoji:E.hour,def:"to stay in a place until something happens",ex:["I waited for the train.","She waited at the café."]},
+{id:"buy",past:"bought",type:"irregular",ipa:"/baɪ/",ipaPast:"/bɔːt/",ru:"покупать",emoji:E.cart,def:"to get something with money",ex:["They bought two coffees.","I bought a ticket yesterday."]},
+{id:"leave",past:"left",type:"irregular",ipa:"/liːv/",ipaPast:"/left/",ru:"уходить, уезжать",emoji:E.kcase,def:"to go away from a place",ex:["The train left at eight o'clock.","We left the hotel early."]},
+{id:"say",past:"said",type:"irregular",ipa:"/seɪ/",ipaPast:"/sed/",ru:"сказать",emoji:E.say,def:"to speak words",ex:["'Hello,' she said.","He said goodbye to his friend."]},
+{id:"see",past:"saw",type:"irregular",ipa:"/siː/",ipaPast:"/sɔː/",ru:"видеть",emoji:E.eye,def:"to notice something with your eyes",ex:["I saw a woman on the platform.","We saw a good film last night."]},
+{id:"send",past:"sent",type:"irregular",ipa:"/send/",ipaPast:"/sent/",ru:"отправлять",emoji:E.post,def:"to make a message or a thing go to another place",ex:["She sent me a message.","I sent a postcard from Rome."]},
+{id:"sit",past:"sat",type:"irregular",ipa:"/sɪt/",ipaPast:"/sæt/",ru:"сидеть, садиться",emoji:E.chair,def:"to rest on a chair",ex:["She sat down next to me.","We sat near the window."]},
+{id:"tell",past:"told",type:"irregular",ipa:"/tel/",ipaPast:"/təʊld/",ru:"рассказывать, сообщать",emoji:E.tell,def:"to give information to a person",ex:["He told her his address.","My grandma told me a story."]},
+{id:"write",past:"wrote",type:"irregular",ipa:"/raɪt/",ipaPast:"/rəʊt/",ru:"писать",emoji:E.write,def:"to make words with a pen or on a computer",ex:["She wrote a postcard.","I wrote his name in my notebook."]}
+];
+const GOALS=["say what happened on a journey or a day out","ask and answer questions about the past","use the past forms of 16 common verbs","tell a short story about meeting someone new"];
+const WARM=[
+{e:E.bus,q:"How do you usually travel to work or school?",m:"I usually take the bus, but sometimes I walk."},
+{e:E.hands,q:"Do you like meeting new people on trains or planes?",m:"No, I'm shy. I usually read or listen to music."},
+{e:E.phones,q:"What do you do on a long journey?",m:"I listen to music or read my book."}];
+const PREDICT=[{w:"train",e:E.train,hit:true},{w:"coffee",e:E.coffee,hit:true},{w:"music",e:E.music,hit:true},{w:"snow",e:E.snow,hit:false},{w:"dog",e:E.dog,hit:false},{w:"hospital",e:E.hosp,hit:false}];
+const REG_BANK=["arrive","ask","exchange","finish","look","move","open","phone","start","stop","talk","wait"];
+const QUIZ1=[
+{id:"qa",letter:"a",need:1,prompt:"Which verb doubles the final consonant before the -ed ending?",correct:["stop"],model:"stop → stopped — double the p!",say:"stopped"},
+{id:"qb",letter:"b",need:4,prompt:"Which four verbs only add -d?",correct:["arrive","exchange","move","phone"],model:"arrive → arrived · exchange → exchanged · move → moved · phone → phoned",say:"arrived, exchanged, moved, phoned"},
+{id:"qc",letter:"c",need:2,prompt:"In which two verbs is the -ed ending pronounced /ɪd/?",correct:["start","wait"],model:"start → started /ˈstɑːtɪd/ · wait → waited /ˈweɪtɪd/",say:"started, waited"}];
+const MATCH=[{base:"buy",past:"bought"},{base:"leave",past:"left"},{base:"say",past:"said"},{base:"see",past:"saw"},{base:"send",past:"sent"},{base:"sit",past:"sat"},{base:"tell",past:"told"},{base:"write",past:"wrote"}];
+const MATCH_POOL=["wrote","bought","sent","sat","left","said","told","saw"];
+const PARTS=[
+{n:1,scene:E.train+" "+E.window+" "+E.woman+" "+E.phones+" "+E.coffee,blocks:[
+{t:"p",h:'When the train <b class="tw">stopped</b> at the station, I <b class="tw">opened</b> my eyes and <b class="tw">looked</b> out of the window. I <b class="tw">saw</b> a woman on the platform. She <span class="gh">was</span> tall and blonde with blue eyes. The train <span class="gh">moved</span> and I <span class="gh">closed</span> my eyes. It was 4.00 p.m. and the train was full.'},
+{t:"p",h:'\'Excuse me. Can I sit here?\' I opened my eyes again. It was the tall, blonde woman.'},
+{t:"p",h:'\'Sure,\' I answered. She <b class="tw">sat</b> down next to me. There was a nice smell. Chanel No. 5. I <b class="tw">started</b> to listen to music on my phone.'},
+{t:"p",h:'\'I love Chopin.\''},
+{t:"p",h:'\'Sorry?\' I <b class="tw">said</b>.'},
+{t:"p",h:'\'You\'re listening to Chopin. I love classical music.\' She smiled. Her eyes were very blue.'},
+{t:"p",h:'We <b class="tw">talked</b> about music until the train <b class="tw">arrived</b> at Paddington Station. \'Would you like a cup of coffee?\' she <b class="tw">asked</b> me. I looked at my watch. \'OK,\' I said. \'I have time.\''}]},
+{n:2,scene:E.coffee+" "+E.chat+" "+E.city+" "+E.watch,blocks:[
+{t:"p",h:'I <b class="tw">bought</b> two coffees at the station café. We <b class="tw">sat</b> down.'},
+{t:"p",h:'\'My name\'s Olivia,\' she <b class="tw">said</b>.'},
+{t:"p",h:'\'I\'m David. Nice to meet you.\''},
+{t:"p",h:'\'What do you do?\' I <b class="tw">asked</b>.'},
+{t:"p",h:'\'I work in property – flats and houses. What do you do?\''},
+{t:"p",h:'\'I work for Citibank.\''},
+{t:"p",h:'\'That\'s interesting!\' said Olivia. \'Do you live in London?\''},
+{t:"p",h:'\'Yes. I have a flat in Chelsea.\''},
+{t:"p",h:'\'Wow! That\'s an expensive part of London!\''},
+{t:"p",h:'I <b class="tw">looked</b> at my watch. \'Time to go. I have a tennis lesson this evening.\''},
+{t:"p",h:'\'I can drive you home,\' she said. \'I live near Chelsea.\' I <b class="tw">told</b> her my address.'}]},
+{n:3,scene:E.car+" "+E.phone+" "+E.ticket+" "+E.violin,blocks:[
+{t:"p",h:'Her car <span class="gh">was</span> in the station car park. It was a BMW.'},
+{t:"p",h:'\'Nice car,\' I <b class="tw">said</b>.'},
+{t:"p",h:'She was a very fast driver. She <b class="tw">stopped</b> outside my flat. We said good-bye, and <span class="gh">exchanged</span> phone numbers. The next morning there was a message from Olivia. She <b class="tw">wrote</b>:'},
+{t:"sms",who:"Olivia",me:false,text:"I really want to c u again! Friday?"},
+{t:"p",h:'On Friday morning, she <span class="gh">phoned</span> me.'},
+{t:"p",h:'\'I have two tickets for a Beethoven concert tonight at the Royal Albert Hall! Can you get them from the box office at 7.15? We can meet in the bar at 7.30. The concert starts at 8.00.\''}]},
+{n:4,scene:E.violin+" "+E.clock+" "+E.phone+" "+E.angry+" "+E.bulb,blocks:[
+{t:"p",h:'I <b class="tw">arrived</b> at the Royal Albert Hall at 7.00. I <span class="gh">got</span> the tickets, and I <b class="tw">waited</b> in the bar. But Olivia <span class="gh">didn\'t arrive</span>. I <b class="tw">looked</b> at my watch. It was 7.45. I looked at my phone. There was a message.'},
+{t:"sms",who:"Olivia",me:false,text:"Sorry! In a meeting. Leave my ticket at the box office."},
+{t:"p",h:'I <b class="tw">left</b> her ticket at the box office and <span class="gh">went</span> to my seat. The concert <b class="tw">started</b>, but Olivia <span class="gh">didn\'t arrive</span>. When the concert finished I phoned her, but her phone was off. I <b class="tw">sent</b> her a text:'},
+{t:"sms",who:"David",me:true,text:"Where r u?"},
+{t:"p",h:'I was very angry. I left the concert hall and went home.'},
+{t:"p",h:'I <b class="tw">opened</b> the door of my flat and <span class="gh">turned on</span> the light…'}]}
+];
+const PART_PLAIN=PARTS.map(function(p){return p.blocks.map(function(b){return b.t==="p"?b.h.replace(/<[^>]*>/g,""):b.text;}).join(" ");});
+const Q17={opts:["She was ill.","She forgot the concert.","Something strange is happening…"]};
+const ENDING=[
+{h:"Olivia was in my flat!"},
+{h:"She was next to the window, with a big black bag."},
+{h:"My laptop, my camera and my watch were in the bag."},
+{h:"'Hello, David,' she said. 'Thanks for your address — and thanks for the concert!'"},
+{h:"Then she ran out of the door. My new 'friend' was a thief!",punch:true},
+{h:"I phoned the police. 'What did she look like?' they asked. 'Tall, blonde… and very blue eyes.'"}
+];
+const ENDING_PLAIN=ENDING.map(function(l){return l.h;}).join(" ");
+const OPINION_OPTS=[E.up+" Yes, it was a good ending",E.thumbDown+" No, it wasn't",E.think+" I'm not sure"];
+const G6=[
+{n:"12.6",title:"be",rows:[
+['I <b class="hl">was</b> at home last night.','I <b class="hl">wasn\'t</b> at home last night.'],
+['You <b class="hl">were</b> very late.','You <b class="hl">weren\'t</b> very late.'],
+['He <b class="hl">was</b> a teacher.','He <b class="hl">wasn\'t</b> a teacher.'],
+['She <b class="hl">was</b> in bed at 10.00.','She <b class="hl">wasn\'t</b> in bed at 10.00.'],
+['It <b class="hl">was</b> cold yesterday.','It <b class="hl">wasn\'t</b> cold yesterday.'],
+['You <b class="hl">were</b> tired last night.','You <b class="hl">weren\'t</b> tired last night.'],
+['We <b class="hl">were</b> in Spain in May.','We <b class="hl">weren\'t</b> in Spain in May.'],
+['They <b class="hl">were</b> nice rooms.','They <b class="hl">weren\'t</b> nice rooms.']],
+qa:[
+['<b class="hl">Was she</b> tired?','Yes, <b class="hl">she was</b>.'],
+['<b class="hl">Were they</b> at school?','No, <b class="hl">they weren\'t</b>.'],
+['Where <b class="hl">were you</b> at 8.00 this morning?','<b class="hl">I was</b> on the bus.']],
+rule:'<b>was / were</b> is the past of <b>am / is / are</b>. To make questions, change the order: <i>She was at home.</i> → <i>Was she at home?</i>'},
+{n:"12.7",title:"Regular verbs",rows:[
+['I play<b class="ed">ed</b> tennis yesterday.','I <b class="hl">didn\'t play</b> tennis yesterday.'],
+['They work<b class="ed">ed</b> all weekend.','They <b class="hl">didn\'t work</b> all weekend.']],
+qa:[
+['<b class="hl">Did you like</b> the film?','Yes, <b class="hl">I did</b>. No, <b class="hl">I didn\'t</b>.'],
+['Where <b class="hl">did they stay</b> in London?','They stay<b class="ed">ed</b> in a hotel in Chelsea.']],
+rule:'For regular verbs add <b>-ed</b> or <b>-d</b> to the infinitive to make the past simple. Negatives: <b>didn\'t + infinitive</b>. Questions: <b>Did + person + infinitive</b>.'},
+{n:"12.8",title:"Irregular verbs",rows:[
+['I <b class="hl">got up</b> late yesterday.','I <b class="hl">didn\'t get up</b> late yesterday.'],
+['They <b class="hl">had</b> lunch at a restaurant.','They <b class="hl">didn\'t have</b> lunch at a restaurant.']],
+qa:[
+['<b class="hl">Did you go</b> on holiday last summer?','Yes, <b class="hl">I did</b>. No, <b class="hl">I didn\'t</b>.'],
+['Where <b class="hl">did you go</b> on holiday?','We <b class="hl">went</b> to Brazil.']],
+rule:'Some verbs are irregular in the past simple, e.g. <b>go → went</b>. Negatives: <b>didn\'t + infinitive</b> (<i>didn\'t get up, didn\'t have</i>). Questions: <b>Did + person + infinitive</b>. Word order: <b>ASI</b> (Auxiliary, Subject, Infinitive) — <i>Did she want to come?</i> <b>QuASI</b> (Question word, Auxiliary, Subject, Infinitive) — <i>What time did they get up?</i>'}
+];
+const SPELL_GROUPS=[
+{rule:"+ -ed",note:"most regular verbs",items:["ask","look","open","start","talk","wait"]},
+{rule:"+ -d",note:"the verb ends in -e",items:["arrive"]},
+{rule:"double + -ed",note:"one vowel + one consonant",items:["stop"]}];
+const ED_SOUND=[
+{b:"t",label:"/t/",note:"after k, p, s, sh, ch",words:["asked","looked","stopped","talked"]},
+{b:"d",label:"/d/",note:"after other sounds",words:["arrived","opened"]},
+{b:"id",label:"/ɪd/",note:"after t or d",words:["started","waited"]}];
+const SORT=[{w:"asked",b:"t"},{w:"arrived",b:"d"},{w:"started",b:"id"},{w:"looked",b:"t"},{w:"opened",b:"d"},{w:"waited",b:"id"},{w:"stopped",b:"t"},{w:"talked",b:"t"}];
+const ITALY=[
+["Last summer my family and I went (go) to Italy for a holiday. We ",{id:"i1",verb:"rent",form:"+",accept:["rented"]}," a house in Umbria, in central Italy, about 5 km from a village called Gubbio. The weather ",{id:"i2",verb:"be",form:"+",accept:["was"]}," fantastic, hot and sunny during the day, but cold at night. We ",{id:"i3",verb:"do",form:"+",accept:["did"]}," different things every day. Sometimes we ",{id:"i4",verb:"go",form:"+",accept:["went"]}," to Perugia or Assisi and ",{id:"i5",verb:"visit",form:"+",accept:["visited"]}," churches and art galleries. On other days we ",{id:"i6",verb:"stay",form:"+",accept:["stayed"]}," in the house. It ",{id:"i7",verb:"have",form:"+",accept:["had"]}," a swimming pool in the garden, so the children ",{id:"i8",verb:"be",form:"+",accept:["were"]}," happy. One afternoon an old woman ",{id:"i9",verb:"arrive",form:"+",accept:["arrived"]}," at the door."],
+["'Good afternoon,' she ",{id:"i10",verb:"say",form:"+",accept:["said"]},". 'I'm your neighbour. Are your children at home?'"],
+["'Yes,' I ",{id:"i11",verb:"answer",form:"+",accept:["answered"]},". 'I think so. Why?'"],
+["'Because about an hour ago I ",{id:"i12",verb:"see",form:"+",accept:["saw"]}," a small boy near the village. I think he was your son.'"],
+["I ",{id:"i13",verb:"look",form:"+",accept:["looked"]}," out of the window. My daughter ",{id:"i14",verb:"be",form:"+",accept:["was"]}," in the swimming pool, but my son ",{id:"i15",verb:"not be",form:"–",accept:["wasn't","was not"]}," there."],
+["'Where ",{id:"i16",verb:"do",form:"?",accept:["did"]}," you see him?' I ",{id:"i17",verb:"ask",form:"+",accept:["asked"]},". '",
+{id:"i18",verb:"do",form:"?",accept:["did"]}," you talk to him?'"],
+["'He was on the road to the village, but I ",{id:"i19",verb:"not speak",form:"–",accept:["didn't speak","did not speak"]}," to him,' the old woman ",{id:"i20",verb:"say",form:"+",accept:["said"]},"."],
+["'Come on,' I ",{id:"i21",verb:"tell",form:"+",accept:["told"]}," my husband. 'We need to go to the village.'"],
+["The old woman ",{id:"i22",verb:"wait",form:"+",accept:["waited"]}," at the house with my daughter and we ",{id:"i23",verb:"go",form:"+",accept:["went"]}," to the village."],
+["My son ",{id:"i24",verb:"be",form:"+",accept:["was"]}," outside a café. He ",{id:"i25",verb:"have",form:"+",accept:["had"]}," a big ice cream in his hand."],
+["'Why ",{id:"i26",verb:"do",form:"?",accept:["did"]}," you leave the house?' I asked him. 'We ",{id:"i27",verb:"be",form:"+",accept:["were"]}," really worried.'"],
+["'I ",{id:"i28",verb:"want",form:"+",accept:["wanted"]}," an ice cream,' he said."]
+];
+const HW1A_ITEMS=[
+{id:"v1",prompt:"buy",accept:["bought"],model:"bought"},
+{id:"v2",prompt:"leave",accept:["left"],model:"left"},
+{id:"v3",prompt:"say",accept:["said"],model:"said"},
+{id:"v4",prompt:"see",accept:["saw"],model:"saw"},
+{id:"v5",prompt:"send",accept:["sent"],model:"sent"},
+{id:"v6",prompt:"sit",accept:["sat"],model:"sat"},
+{id:"v7",prompt:"tell",accept:["told"],model:"told"},
+{id:"v8",prompt:"write",accept:["wrote"],model:"wrote"}];
+const HW1B=[
+{id:"p1",base:"send",past:"sent",time:"last night",prompt:"send a message / last night",modelP:"I sent a message last night.",modelN:"I didn't send a message last night."},
+{id:"p2",base:"buy",past:"bought",time:"last month",prompt:"buy new clothes / last month",modelP:"I bought new clothes last month.",modelN:"I didn't buy new clothes last month."},
+{id:"p3",base:"see",past:"saw",time:"last weekend",prompt:"see my friends / last weekend",modelP:"I saw my friends last weekend.",modelN:"I didn't see my friends last weekend."},
+{id:"p4",base:"leave",past:"left",time:"this morning",prompt:"leave the house early / this morning",modelP:"I left the house early this morning.",modelN:"I didn't leave the house early this morning."},
+{id:"p5",base:"sit",past:"sat",time:"in the last class",prompt:"sit next to a friend / in the last class",modelP:"I sat next to a friend in the last class.",modelN:"I didn't sit next to a friend in the last class."},
+{id:"p6",base:"write",past:"wrote",time:"yesterday",prompt:"write an email / yesterday",modelP:"I wrote an email yesterday.",modelN:"I didn't write an email yesterday."},
+{id:"p7",base:"tell",past:"told",time:"last night",prompt:"tell a story to a child / last night",modelP:"I told a story to a child last night.",modelN:"I didn't tell a story to a child last night."},
+{id:"p8",base:"say",past:"said",time:"last week",prompt:"say hello to a stranger / last week",modelP:"I said hello to a stranger last week.",modelN:"I didn't say hello to a stranger last week."}];
+const HW2A=[{w:"bought",b:"horse"},{w:"left",b:"egg"},{w:"said",b:"egg"},{w:"saw",b:"horse"},{w:"sent",b:"egg"},{w:"told",b:"phone"}];
+const HW3A_ITEMS=[
+{id:"g1",prompt:"arrive",accept:["arrived"],model:"arrived"},
+{id:"g2",prompt:"ask",accept:["asked"],model:"asked"},
+{id:"g3",prompt:"do",accept:["did"],model:"did"},
+{id:"g4",prompt:"get up",accept:["got up"],model:"got up"},
+{id:"g5",prompt:"go",accept:["went"],model:"went"},
+{id:"g6",prompt:"have",accept:["had"],model:"had"},
+{id:"g7",prompt:"rent",accept:["rented"],model:"rented"},
+{id:"g8",prompt:"stay",accept:["stayed"],model:"stayed"},
+{id:"g9",prompt:"visit",accept:["visited"],model:"visited"},
+{id:"g10",prompt:"wait",accept:["waited"],model:"waited"}];
+const HW3B=[
+["I went to Türkiye for my holidays last year. I ",{id:"b2",verb:"get up",accept:["got up"]}," very late this morning. We ",{id:"b3",verb:"arrive",accept:["arrived"]}," at the airport at six o'clock in the evening. I ",{id:"b4",verb:"have",accept:["had"]}," dinner in a restaurant last night. I ",{id:"b5",verb:"wait",accept:["waited"]}," for the bus for two hours. We ",{id:"b6",verb:"stay",accept:["stayed"]}," in a hotel near the beach. I ",{id:"b7",verb:"ask",accept:["asked"]}," my girlfriend to marry me in Rome. I ",{id:"b8",verb:"do",accept:["did"]}," a lot of exercise last week. My parents ",{id:"b9",verb:"visit",accept:["visited"]}," us last weekend. I ",{id:"b10",verb:"rent",accept:["rented"]}," a bike to travel round the island."]
+];
+const HW3C=[
+{id:"c2",prompt:"I / not like / the food in that restaurant",accept:["i didn't like the food in that restaurant"],model:"I didn't like the food in that restaurant."},
+{id:"c3",prompt:"we / see / a good film last night",accept:["we saw a good film last night"],model:"We saw a good film last night."},
+{id:"c4",prompt:"you / not call / me yesterday",accept:["you didn't call me yesterday"],model:"You didn't call me yesterday."},
+{id:"c5",prompt:"why / you buy / a new car",accept:["why did you buy a new car"],model:"Why did you buy a new car?"},
+{id:"c6",prompt:"they / book / the tickets online",accept:["they booked the tickets online"],model:"They booked the tickets online."},
+{id:"c7",prompt:"he / send / me a text this morning",accept:["he sent me a text this morning"],model:"He sent me a text this morning."},
+{id:"c8",prompt:"you / go to work / by train yesterday",accept:["did you go to work by train yesterday"],model:"Did you go to work by train yesterday?"},
+{id:"c9",prompt:"she / not want / a coffee",accept:["she didn't want a coffee"],model:"She didn't want a coffee."},
+{id:"c10",prompt:"you / tell / me your address",accept:["did you tell me your address"],model:"Did you tell me your address?"}];
+const HW3D=[
+["A: Jack! Over here!  B: Pippa! It's great to see you!  A: Did you have a good trip?  B: Yes, thanks. It ",{id:"d2",verb:"be",accept:["was"]}," fine.  A: Are you hungry?  B: No, I ",{id:"d3",verb:"have",accept:["had"]}," lunch on the train.  A: Really? What ",{id:"d4",verb:"you / have",accept:["did you have"]},"?  B: Some sandwiches. I ",{id:"d5",verb:"buy",accept:["bought"]}," them at the station this morning.  A: Good idea. ",{id:"d6",verb:"you / drive",accept:["did you drive"]}," to the station?  B: No, I ",{id:"d7",verb:"get",accept:["got"]}," a taxi.  A: Did you? What time ",{id:"d8",verb:"you / leave",accept:["did you leave"]}," home?  B: The taxi ",{id:"d9",verb:"arrive",accept:["arrived"]}," at seven o'clock.  A: That's early! Are you tired?  B: A bit. I ",{id:"d10",verb:"not sleep",accept:["didn't sleep","did not sleep"]}," well last night.  A: Well, here's my car. Let's go home and you can relax."]
+];
+const HW4=[
+["A: Did you have a good journey?  B: No, I didn't sit down for two hours because the train was full.  A: My grandparents went to China last year.  B: ",{id:"w2",hint:"Th… i…",accept:["that's interesting","that is interesting"]},"! Where did they go?  A: Can you buy the ",{id:"w3",hint:"t…",accept:["tickets"]}," for the concert today?  B: Yes, I can go to the box office after work.  A: What time is it? Is it ",{id:"w4a",hint:"t…",accept:["time"]}," to ",{id:"w4b",hint:"g…",accept:["go"]},"?  B: Yes, it is. It's 9.45 and the class starts at 10.00.  A: Did you ",{id:"w5",hint:"ex…",accept:["exchange"]}," numbers with the girl you met at the party?  B: Yes, but she didn't call me.  A: Mmm, that's a ",{id:"w6a",hint:"n…",accept:["nice"]}," ",{id:"w6b",hint:"s…",accept:["smell"]},". Is Dad cooking?  B: Yes, he's making a chocolate cake."]
+];
+const GAPSETS={italy:{body:"story7Body",done:"story7Done",paras:ITALY},hw3b:{body:"hw3bBody",done:null,paras:HW3B},hw3d:{body:"hw3dBody",done:null,paras:HW3D},hw4:{body:"hw4Body",done:null,paras:HW4}};
+const TYPEDSETS={hw1a:{el:"hw1aList",items:HW1A_ITEMS},hw3a:{el:"hw3aList",items:HW3A_ITEMS}};
+const MCQ_GROUPS={
+p1:{el:"qList1",max:4,items:[
+{id:"q1",kind:"Question 1",q:"Where did the man first see the woman?",opts:["On the platform","In the café","On the train"],a:0,proof:"I saw a woman on the platform."},
+{id:"q2",kind:"Question 2",q:"What was the woman's perfume?",opts:["Chanel No. 5","Dior No. 1","She didn't wear perfume"],a:0,proof:"There was a nice smell. Chanel No. 5."},
+{id:"q3",kind:"Question 3",q:"What did they talk about?",opts:["Football","Music","Work"],a:1,proof:"We talked about music until the train arrived at Paddington Station."},
+{id:"q4",kind:"Question 4",q:"What did the woman invite him to do when the train arrived?",opts:["Have a cup of coffee","Go to a concert","Drive her home"],a:0,proof:"'Would you like a cup of coffee?' she asked me."}]},
+p2:{el:"qList2",max:4,items:[
+{id:"q5",kind:"Question 5",q:"What does Olivia do?",opts:["She works in property","She works for Citibank","She's a tennis teacher"],a:0,proof:"I work in property – flats and houses."},
+{id:"q6",kind:"Question 6",q:"What does the man do?",opts:["He's a driver","He works for Citibank","He works in a café"],a:1,proof:"I work for Citibank."},
+{id:"q7",kind:"Question 7",q:"Where does he live?",opts:["In Chelsea","Near Paddington Station","In Paris"],a:0,proof:"I have a flat in Chelsea."},
+{id:"q8",kind:"Question 8",q:"Where does Olivia live?",opts:["In Chelsea too","Near Chelsea","Next to the Royal Albert Hall"],a:1,proof:"I live near Chelsea."}]},
+p3:{el:"qList3",max:4,items:[
+{id:"q9",kind:"Question 9",q:"What kind of car did Olivia have?",opts:["A Mercedes","A BMW","A Mini"],a:1,proof:"It was a BMW."},
+{id:"q10",kind:"Question 10",q:"What did she write in the message?",opts:["Sorry! In a meeting.","I really want to c u again! Friday?","Where r u?"],a:1,proof:"I really want to c u again! Friday?"},
+{id:"q11",kind:"Question 11",q:"What did she have two tickets for?",opts:["A Chopin concert","A tennis lesson","A Beethoven concert"],a:2,proof:"I have two tickets for a Beethoven concert tonight at the Royal Albert Hall!"},
+{id:"q12",kind:"Question 12",q:"Where did she want to meet him? What time?",opts:["At the box office at 7.15","In the bar at 7.30","At the station at 8.00"],a:1,proof:"We can meet in the bar at 7.30."}]},
+p4:{el:"qList4",max:4,items:[
+{id:"q13",kind:"Question 13",q:"What time did he arrive at the concert hall?",opts:["At 7.00","At 7.15","At 7.45"],a:0,proof:"I arrived at the Royal Albert Hall at 7.00."},
+{id:"q14",kind:"Question 14",q:"What happened at 7.45? What did David do?",opts:["Olivia arrived","He got a message and left her ticket at the box office","The concert finished"],a:1,proof:"It was 7.45. I looked at my phone. There was a message."},
+{id:"q15",kind:"Question 15",q:"What did David do when the concert finished?",opts:["He phoned Olivia","He went home","He waited in the bar"],a:0,proof:"When the concert finished I phoned her, but her phone was off."},
+{id:"q16",kind:"Question 16",q:"What did he do after that?",opts:["He sent her a text","He bought a coffee","He drove home"],a:0,proof:"I sent her a text: Where r u?"}]},
+trans:{el:"transList",max:6,items:[
+{id:"t1",kind:"Make it negative",q:"“I was at home last night.”",opts:["I wasn't at home last night.","I didn't was at home last night."],a:0,proof:"be → wasn't / weren't. Never use didn't with be!"},
+{id:"t2",kind:"Make it negative",q:"“You were very late.”",opts:["You didn't be very late.","You weren't very late."],a:1,proof:"you → weren't. No auxiliary with be."},
+{id:"t3",kind:"Make it negative",q:"“I played tennis yesterday.”",opts:["I didn't played tennis yesterday.","I didn't play tennis yesterday."],a:1,proof:"didn't + infinitive: didn't play (not played)."},
+{id:"t4",kind:"Make it negative",q:"“They had lunch at a restaurant.”",opts:["They didn't have lunch at a restaurant.","They didn't had lunch at a restaurant."],a:0,proof:"didn't + infinitive: didn't have (not had)."},
+{id:"t5",kind:"Make it a question",q:"“She was tired.”",opts:["Did she was tired?","Was she tired?"],a:1,proof:"With be, change the order: She was → Was she…?"},
+{id:"t6",kind:"Make it a question",q:"“You liked the film.”",opts:["Did you like the film?","Did you liked the film?"],a:0,proof:"Did + person + infinitive: Did you like…?"}]},
+spell:{el:"spellList",max:3,items:[
+{id:"sp1",kind:"Spelling",q:"Which verb doubles the last letter before -ed?",opts:["stop","start","wait"],a:0,proof:"stop → stopped: one vowel + one consonant → double the letter!"},
+{id:"sp2",kind:"Spelling",q:"Which verb adds only -d?",opts:["ask","arrive","open"],a:1,proof:"arrive ends in -e, so we add only -d: arrived."},
+{id:"sp3",kind:"Spelling",q:"Which verb is NOT regular?",opts:["wait","talk","write"],a:2,proof:"write → wrote. It's irregular!"}]},
+facts:{el:"factList",max:4,items:[
+{id:"f1",kind:"Fact or fiction?",emoji:E.loco,q:"The Trans-Siberian Railway is about 9,300 km long.",opts:["True","False"],a:0,proof:"True! It runs 9,289 km from Moscow to Vladivostok. The first trains travelled it more than 100 years ago."},
+{id:"f2",kind:"Fact or fiction?",emoji:E.bullet,q:"Japan's first Shinkansen trains ran in 1964.",opts:["True","False"],a:0,proof:"True! The first bullet train ran between Tokyo and Osaka in 1964."},
+{id:"f3",kind:"Fact or fiction?",emoji:E.metro,q:"The world's first underground railway opened in Paris.",opts:["True","False"],a:1,proof:"False! It opened in London in 1863. Paris opened its metro later, in 1900."},
+{id:"f4",kind:"Fact or fiction?",emoji:E.magnet,q:"A Japanese maglev train travelled faster than 600 km/h.",opts:["True","False"],a:0,proof:"True! In 2015 the L0 maglev reached 603 km/h — a world record."}]},
+bonus:{el:"bonusList",max:6,items:[]}};
+const BONUS_BANK=[
+{id:"b1",kind:"Mixed challenge",q:"___ you at home last night?",opts:["Was","Were","Did"],a:1,proof:"you → were: Were you at home?"},
+{id:"b2",kind:"Mixed challenge",q:"She ___ to music yesterday.",opts:["listen","listened","listens"],a:1,proof:"Yesterday → past simple: listened."},
+{id:"b3",kind:"Mixed challenge",q:"I ___ see the film last night.",opts:["didn't","wasn't","don't"],a:0,proof:"Negative past = didn't + infinitive."},
+{id:"b4",kind:"Mixed challenge",q:"Where ___ they go on holiday?",opts:["did","were","was"],a:0,proof:"Questions with go → Did / did."},
+{id:"b5",kind:"Mixed challenge",q:"buy → ___",opts:["buyed","bought","brought"],a:1,proof:"buy → bought /bɔːt/."},
+{id:"b6",kind:"Mixed challenge",q:"stop → ___",opts:["stoped","stopped","stopt"],a:1,proof:"Double the p: stopped."},
+{id:"b7",kind:"Mixed challenge",q:"We ___ happy yesterday.",opts:["was","were","did"],a:1,proof:"we → were."},
+{id:"b8",kind:"Mixed challenge",q:"___ she like the coffee?",opts:["Did","Was","Were"],a:0,proof:"like is a verb → Did she like…?"},
+{id:"b9",kind:"Mixed challenge",q:"say → ___",opts:["sayed","said","sed"],a:1,proof:"say → said /sed/."},
+{id:"b10",kind:"Mixed challenge",q:"They ___ lunch at a restaurant.",opts:["had","have","did have"],a:0,proof:"have → had (irregular)."},
+{id:"b11",kind:"Mixed challenge",q:"It ___ cold last week.",opts:["were","was","did"],a:1,proof:"it → was."},
+{id:"b12",kind:"Mixed challenge",q:"I didn't ___ up late.",opts:["got","get","gets"],a:1,proof:"After didn't → infinitive: get."}];
+const CONVS=[
+{id:"cv1",title:"Conversation 1 · Saturday shopping",lines:[
+{sp:"A",parts:["Where did you ",{g:"g1",opts:["go","went"],a:0}," on Saturday?"]},
+{sp:"B",parts:["I ",{g:"g2",opts:["go","went"],a:1}," shopping for clothes."]},
+{sp:"A",parts:["What did you ",{g:"g3",opts:["buy","bought"],a:0},"?"]},
+{sp:"B",parts:["I ",{g:"g4",opts:["buy","bought"],a:1}," a new jacket."]},
+{sp:"A",parts:[{g:"g5",opts:["Did","Was"],a:1}," it expensive?"]},
+{sp:"B",parts:["No, it ",{g:"g6",opts:["didn't","wasn't"],a:1},"."]}]},
+{id:"cv2",title:"Conversation 2 · At the cinema",lines:[
+{sp:"A",parts:["What ",{g:"g7",opts:["did you do","did you"],a:0}," last night?"]},
+{sp:"B",parts:["I ",{g:"g8",opts:["was","went"],a:1}," to the cinema. I ",{g:"g9",opts:["see","saw"],a:1}," a new French film."]},
+{sp:"A",parts:[{g:"g10",opts:["Did","Was"],a:0}," you ",{g:"g11",opts:["like","liked"],a:0}," it?"]},
+{sp:"B",parts:["No, I ",{g:"g12",opts:["didn't like","didn't liked"],a:0}," it very much. It ",{g:"g13",opts:["was","were"],a:0}," very slow."]}]}];
+const ORDERQ=[
+{id:"o1",tag:"ASI",hint:"she / want / to come",target:["Did","she","want","to","come?"],pool:[1,4,0,3,2]},
+{id:"o2",tag:"QuASI",hint:"what time / they / get up",target:["What","time","did","they","get","up?"],pool:[3,5,1,0,4,2]}];
+const MODEL_STORY="Last summer I went to Spain with my family. We stayed in a small hotel near the beach. Every morning we swam in the sea. In the evenings we ate pizza and talked. One day we visited an old castle and took lots of photos. I didn't want to go home. It was a fantastic week!";
+const DEMOS={
+d1:{st:[["She","ws"],["was","wa"],["at home.",""]],qu:[["Was","wa"],["she","ws"],["at home?",""]],capSt:"Statement: Subject + was …",capQu:"Question: swap the order — Was + subject …?",btnSt:"Make a question ⇄",btnQu:"Back to statement ⇄"},
+d2:{st:[["They","ws"],["got up","wi"],["at eight.",""]],qu:[["What time","wq"],["did","wa"],["they","ws"],["get up?","wi"]],capSt:"Statement: They got up at eight.",capQu:"QuASI: Question word + Auxiliary + Subject + Infinitive",btnSt:"Ask about the time ⇄",btnQu:"Back to statement ⇄"}};
+const GRAMMAR_HTML='<p class="usage"><b>Usage:</b> use the past simple to talk about finished actions and states in the past.</p><h4>Regular &amp; irregular verbs</h4><div class="table-wrap"><table><tr><th></th><th>Forms</th><th>Examples</th></tr><tr><td class="row-sign">+</td><td>regular: verb + <b>-ed</b><br>irregular: special past form</td><td>They <b>talked</b> about music.<br>She <b>bought</b> a coffee.</td></tr><tr><td class="row-sign">–</td><td><b>didn\'t</b> + infinitive</td><td>He <b>didn\'t want</b> to say goodbye.</td></tr><tr><td class="row-sign">?</td><td><b>Did</b> + person + infinitive</td><td><b>Did</b> you <b>like</b> the music?</td></tr></table></div><h4>Short answers</h4><div class="table-wrap"><table><tr><th>Question</th><th>Short answers</th></tr><tr><td>Did you like it?</td><td>Yes, I <b>did</b>. / No, I <b>didn\'t</b>.</td></tr></table></div><h4>be → was / were</h4><div class="table-wrap"><table><tr><th></th><th>Forms</th><th>Examples</th></tr><tr><td class="row-sign">+</td><td>I / he / she / it → <b>was</b><br>you / we / they → <b>were</b></td><td>It <b>was</b> cold yesterday.<br>They <b>were</b> late.</td></tr><tr><td class="row-sign">–</td><td><b>wasn\'t</b> / <b>weren\'t</b></td><td>I <b>wasn\'t</b> tired.<br>We <b>weren\'t</b> late.</td></tr><tr><td class="row-sign">?</td><td><b>Was / Were</b> + person …?</td><td><b>Were</b> you at home?</td></tr></table></div><h4>Short answers with was / were</h4><div class="table-wrap"><table><tr><th>Question</th><th>Short answers</th></tr><tr><td>Was she tired?</td><td>Yes, she <b>was</b>. / No, she <b>wasn\'t</b>.</td></tr><tr><td>Were they late?</td><td>Yes, they <b>were</b>. / No, they <b>weren\'t</b>.</td></tr></table></div><div class="note-warn mistake"><b>Common mistake:</b><br>✗ Did she bought a coffee? → ✓ Did she buy a coffee?<br>✗ Where you were yesterday? → ✓ Where were you yesterday?</div>';
+const MAX={s3:16,s5:19,s7:49,s9:4,s10:6};
+const TOTAL_MAX=94;
+
+const $=function(id){return document.getElementById(id);};
+const secLabel=$("secLabel"),progressFill=$("progressFill"),rail=$("rail"),soundBtn=$("soundBtn"),
+heroVisual=$("heroVisual"),heroChips=$("heroChips"),goalsList=$("goalsList"),wlGrid=$("wlGrid"),wlToggle=$("wlToggle"),
+panelGrammar=$("panel-grammar"),panelWordlist=$("panel-wordlist"),startBtn=$("startBtn"),
+warmInstr=$("warmInstr"),warmScene=$("warmScene"),warmList=$("warmList"),
+predTiles=$("predTiles"),predMsg=$("predMsg"),predReset=$("predReset"),storyCast=$("storyCast"),
+scoreChip3=$("scoreChip3"),q17opts=$("q17opts"),q17fb=$("q17fb"),
+cinemaLines=$("cinemaLines"),cinemaDots=$("cinemaDots"),cinemaIdle=$("cinemaIdle"),
+watchBtn=$("watchBtn"),watchAgainBtn=$("watchAgainBtn"),endingListenBtn=$("endingListenBtn"),
+opinionBox=$("opinionBox"),opinionOpts=$("opinionOpts"),opinionFb=$("opinionFb"),
+spellGrid=$("spellGrid"),soundCols=$("soundCols"),
+flipGrid=$("flipGrid"),flipAllBtn=$("flipAllBtn"),flipHideBtn=$("flipHideBtn"),edDemoBtn=$("edDemoBtn"),
+s5chip=$("s5chip"),sortTray=$("sortTray"),sortFb=$("sortFb"),typedList=$("typedList"),typedDone=$("typedDone"),spellList=$("spellList"),
+g6Blocks=$("g6Blocks"),demo1Chips=$("demo1Chips"),demo1Btn=$("demo1Btn"),demo1Cap=$("demo1Cap"),
+demo2Chips=$("demo2Chips"),demo2Btn=$("demo2Btn"),demo2Cap=$("demo2Cap"),
+s7chip=$("s7chip"),convList=$("convList"),orderList=$("orderList"),transList=$("transList"),
+story7Body=$("story7Body"),story7Done=$("story7Done"),
+modelStoryBtn=$("modelStoryBtn"),modelStoryListen=$("modelStoryListen"),modelStoryBox=$("modelStoryBox"),
+writeBox=$("writeBox"),writeCompareBtn=$("writeCompareBtn"),writeModelBox=$("writeModelBox"),
+s9chip=$("s9chip"),factList=$("factList"),
+s10chip=$("s10chip"),resPct=$("resPct"),donutFg=$("donutFg"),resEarned=$("resEarned"),resMax=$("resMax"),
+tierMsg=$("tierMsg"),resBars=$("resBars"),resWords=$("resWords"),resWordsHint=$("resWordsHint"),
+bonusList=$("bonusList"),restartBtn=$("restartBtn"),downloadBtn=$("downloadBtn"),confettiLayer=$("confettiLayer"),
+hwChip=$("hwChip"),hw1aList=$("hw1aList"),hw1bList=$("hw1bList"),sort2Tray=$("sort2Tray"),sort2Fb=$("sort2Fb"),
+hw3aList=$("hw3aList"),hw3cList=$("hw3cList"),
+footerNav=$("footerNav"),backBtn=$("backBtn"),nextBtn=$("nextBtn"),footScore=$("footScore"),
+vocabModal=$("vocabModal"),modalClose=$("modalClose"),vcVisual=$("vcVisual"),vcWord=$("vcWord"),vcSpeak=$("vcSpeak"),
+vcIpa=$("vcIpa"),vcPos=$("vcPos"),vcTransBtn=$("vcTransBtn"),vcRu=$("vcRu"),vcDef=$("vcDef"),vcEx=$("vcEx"),vcLearn=$("vcLearn"),
+lessonMain=$("lessonMain");
+const quizBlocks=$("quizBlocks"),quizSum=$("quizSum"),matchBase=$("matchBase"),matchPool=$("matchPool"),quizFb2=$("quizFb2"),quizReset=$("quizReset");
+
+function freshState(){return{sec:1,sound:true,learning:new Set(),expanded:false,picks:[],predDone:false,selChip:null,pred17:null,
+mcq:{p1:{},p2:{},p3:{},p4:{},trans:{},spell:{},facts:{},bonus:{}},sort:{},typed:{},gaps:{},demo:{d1:false,d2:false},
+sg:{italy:{},hw3b:{},hw3d:{},hw4:{}},typed2:{hw1a:{},hw3a:{}},sort2:{},sel2:null,personal:{},sent:{},
+ending:{watched:false,playing:false,opinion:null},
+order:{o1:{placed:[],done:false,ok:false},o2:{placed:[],done:false,ok:false}},
+quiz:{q:{qa:{picks:[],done:false},qb:{picks:[],done:false},qc:{picks:[],done:false}},match:{done:{},sel:null}}};}
+let state=freshState();
+HW1B.forEach(function(it){state.personal[it.id]={mode:"+",done:false,ok:false};});
+let listeningBtn=null,lastFocus=null,currentWord=null,activeSpeakBtn=null,lastTotal=0,cinemaTimers=[];
+
+function save(){try{localStorage.setItem("sot-12a-v2",JSON.stringify({learning:Array.from(state.learning),sound:state.sound}));}catch(err){}}
+function load(){try{const raw=localStorage.getItem("sot-12a-v2");if(!raw){return;}const d=JSON.parse(raw);if(Array.isArray(d.learning)){d.learning.forEach(function(w){state.learning.add(w);});}if(typeof d.sound==="boolean"){state.sound=d.sound;}}catch(err){}}
+function norm(s){return s.toLowerCase().replace(/\u2019/g,"'").replace(/\s+/g," ").replace(/[.!?]+$/,"").replace(/did not/g,"didn't").trim();}
+function stripHtml(s){return s.replace(/<[^>]*>/g,"");}
+G6.forEach(function(b){b.plain=b.rows.map(function(r){return stripHtml(r[0])+" "+stripHtml(r[1]);}).join(" ")+" "+b.qa.map(function(r){return stripHtml(r[0])+" "+stripHtml(r[1]);}).join(" ");});
+function visualNode(key,emoji,cls){
+if(IMG[key]){const im=document.createElement("img");im.src=IMG[key];im.alt=key;im.className=cls||"";im.onerror=function(){const sp=document.createElement("span");sp.className=cls||"";sp.textContent=emoji;if(im.parentNode){im.parentNode.replaceChild(sp,im);}};return im;}
+const holder=document.createElement("span");holder.className=cls||"";holder.textContent=emoji;return holder;}
+function speakBtn(text,label){const b=document.createElement("button");b.type="button";b.className="speak-btn";b.setAttribute("data-speak","");b.dataset.text=text;b.setAttribute("aria-label",label||"Listen");b.textContent=E.sound;return b;}
+function pauseSourceMedia(except){document.querySelectorAll("audio.sb-media,video.sb-media").forEach(function(player){if(player!==except){player.pause();}});}
+document.addEventListener("play",function(event){if(event.target.matches("audio.sb-media,video.sb-media")){stopSpeak();pauseSourceMedia(event.target);}},true);
+function stopSpeak(){try{if("speechSynthesis" in window){window.speechSynthesis.cancel();}}catch(err){}
+if(activeSpeakBtn){activeSpeakBtn.classList.remove("speaking");activeSpeakBtn=null;}
+if(listeningBtn){listeningBtn.textContent=E.sound+" Listen";listeningBtn=null;}}
+function setSound(on){state.sound=on;soundBtn.textContent=on?E.sound+" Sound on":E.mute+" Sound off";soundBtn.setAttribute("aria-pressed",on?"true":"false");soundBtn.classList.toggle("muted",!on);if(!on){pauseSourceMedia();stopSpeak();}save();}
+function speak(key,text,btn){
+pauseSourceMedia();
+if(!state.sound){setSound(true);}
+stopSpeak();
+try{
+if(AUDIO[key]){const au=new Audio(AUDIO[key]);au.play().catch(function(){});return;}
+if(!("speechSynthesis" in window)){return;}
+const syn=window.speechSynthesis;const ut=new SpeechSynthesisUtterance(text);ut.lang="en-GB";ut.rate=0.95;
+const vs=syn.getVoices();let v=null;
+for(let i=0;i<vs.length;i++){if(vs[i].lang==="en-GB"){v=vs[i];break;}}
+if(!v){for(let j=0;j<vs.length;j++){if(vs[j].lang&&vs[j].lang.indexOf("en")===0){v=vs[j];break;}}}
+if(v){ut.voice=v;}
+if(btn){activeSpeakBtn=btn;btn.classList.add("speaking");
+ut.onend=function(){btn.classList.remove("speaking");if(activeSpeakBtn===btn){activeSpeakBtn=null;}if(btn===listeningBtn){listeningBtn.textContent=E.sound+" Listen";listeningBtn=null;}};
+ut.onerror=ut.onend;}
+syn.speak(ut);}catch(err){}}
+function togglePartListen(btn,text){
+if(listeningBtn===btn){stopSpeak();return;}
+if(!("speechSynthesis" in window)){return;}
+speak("",text,btn);listeningBtn=btn;btn.textContent=E.stop+" Stop";}
+function highlightPast(s,p){const i=s.indexOf(p);if(i<0){return s;}return s.slice(0,i)+"<b>"+p+"</b>"+s.slice(i+p.length);}
+function shakeEl(el){el.classList.remove("shake");void el.offsetWidth;el.classList.add("shake");}
+
+function buildHero(){heroVisual.replaceChildren(visualNode("hero",E.train,"hero-emoji"));heroChips.replaceChildren();
+[E.coffee,E.music,E.kcase].forEach(function(em,i){const sp=document.createElement("span");sp.className="chip chip-"+(i+1);sp.textContent=em;heroChips.appendChild(sp);});}
+function buildGoals(){GOALS.forEach(function(g){const li=document.createElement("li");li.textContent=g;goalsList.appendChild(li);});}
+function buildRail(){SECTIONS.forEach(function(s){const b=document.createElement("button");b.type="button";b.className="rail-dot";b.dataset.go=String(s.n);b.textContent=String(s.n);b.title=s.name;b.setAttribute("aria-label","Section "+s.n+": "+s.name);rail.appendChild(b);});}
+function buildWordlist(){wlGrid.replaceChildren();WORDS.forEach(function(w,i){const b=document.createElement("button");b.type="button";b.className="wl-item"+(i>=12?" wl-extra hidden":"");b.dataset.word=w.id;
+b.innerHTML='<span class="wl-num">'+(i+1)+'</span><span class="wl-word">'+w.id+'</span><span class="wl-type">'+(w.type==="regular"?"reg":"irr")+'</span><span class="wl-check hidden" data-check="'+w.id+'">✓</span>';wlGrid.appendChild(b);});}
+function refreshBadges(){document.querySelectorAll("[data-check]").forEach(function(sp){sp.classList.toggle("hidden",!state.learning.has(sp.getAttribute("data-check")));});}
+function buildGrammar(){panelGrammar.innerHTML=GRAMMAR_HTML;}
+function buildWarm(){warmInstr.textContent="Tap a card, answer the question about you, then tap again to hide the model answer.";
+warmScene.replaceChildren(visualNode("scene",E.train+" "+E.phones+" "+E.coffee+" "+E.kcase+" "+E.window,"scene-emoji"));
+warmList.replaceChildren();
+WARM.forEach(function(c,i){const b=document.createElement("button");b.type="button";b.className="warm-card";b.dataset.warm=String(i);b.setAttribute("aria-expanded","false");
+b.innerHTML='<span class="warm-emoji">'+c.e+'</span><span class="warm-body"><span class="warm-q">'+c.q+'</span><span class="warm-hint">Tap to see a model answer</span><span class="warm-model hidden"><span class="note-ok">'+c.m+'</span><span class="warm-turn">'+E.mic+' Your turn — say your answer!</span></span></span>';warmList.appendChild(b);});}
+function buildPredict(){predTiles.replaceChildren();
+PREDICT.forEach(function(t,i){const b=document.createElement("button");b.type="button";b.className="tile";b.dataset.tile=String(i);
+b.innerHTML='<span class="tile-e">'+t.e+'</span><span class="tile-w">'+t.w+'</span><span class="tile-s"></span>';predTiles.appendChild(b);});
+predMsg.textContent="Tap 3 words — just guesses, no points!";predReset.classList.add("hidden");}
+function resetPredict(){state.picks=[];state.predDone=false;buildPredict();}
+function pickTile(i,btn){if(state.predDone){return;}
+const at=state.picks.indexOf(i);
+if(at>=0){state.picks.splice(at,1);btn.classList.remove("picked");return;}
+if(state.picks.length>=3){return;}
+state.picks.push(i);btn.classList.add("picked");
+if(state.picks.length===3){state.predDone=true;let hits=0;
+predTiles.querySelectorAll("[data-tile]").forEach(function(tb){const k=Number(tb.dataset.tile);const st=tb.querySelector(".tile-s");
+if(state.picks.indexOf(k)>=0){if(PREDICT[k].hit){hits++;tb.classList.add("hit");st.textContent="in the story ✓";}else{tb.classList.add("miss");st.textContent="not this time";}}else{tb.classList.add("fade");}});
+predMsg.textContent="You guessed "+hits+" of 3! Now read the story "+E.down;predReset.classList.remove("hidden");}}
+function buildParts(){
+storyCast.textContent="David "+E.person+" · Olivia "+E.woman+" · London "+E.train;
+PARTS.forEach(function(part){
+const body=$("partBody"+part.n);body.replaceChildren();
+part.blocks.forEach(function(b){
+if(b.t==="p"){const p=document.createElement("p");p.innerHTML=b.h;body.appendChild(p);}
+else{const d=document.createElement("div");d.className="sms"+(b.me?" me":"");d.innerHTML='<span class="sms-who">'+b.who+" "+E.phone+"</span>"+b.text;body.appendChild(d);}});
+$("sceneP"+part.n).replaceChildren(visualNode("sceneP"+part.n,part.scene,"scene-emoji"));});}
+function renderQ17(){
+q17opts.replaceChildren();
+Q17.opts.forEach(function(o,i){const b=document.createElement("button");b.type="button";b.className="opt-btn";b.dataset.p17=String(i);b.textContent=o;
+if(state.pred17!==null){b.disabled=true;b.classList.add(i===state.pred17?"is-ok":"is-dim");}
+q17opts.appendChild(b);});
+if(state.pred17!==null){q17fb.innerHTML='<div class="note-ok"><b>Interesting guess!</b> '+E.eyes+' The story does not tell us — yet. Keep your prediction!</div>';q17fb.classList.remove("hidden");}
+else{q17fb.classList.add("hidden");}}
+function pick17(i){if(state.pred17!==null){return;}state.pred17=i;renderQ17();}
+
+function clearCinemaTimers(){cinemaTimers.forEach(function(t){window.clearTimeout(t);});cinemaTimers=[];}
+function buildCinema(){
+clearCinemaTimers();
+cinemaLines.replaceChildren();
+ENDING.forEach(function(l){const p=document.createElement("p");p.className="cline hidden"+(l.punch?" punch":"");p.textContent=l.h;cinemaLines.appendChild(p);});
+cinemaDots.replaceChildren();
+ENDING.forEach(function(){const d=document.createElement("span");d.className="cdot";cinemaDots.appendChild(d);});
+cinemaIdle.classList.remove("hidden");
+watchBtn.classList.remove("hidden");watchBtn.disabled=false;watchBtn.textContent=E.play+" Watch the ending";
+watchAgainBtn.classList.add("hidden");watchAgainBtn.disabled=false;
+endingListenBtn.classList.add("hidden");endingListenBtn.textContent=E.sound+" Listen again";
+opinionBox.classList.add("hidden");}
+function watchEnding(src){
+if(state.ending.playing){return;}
+state.ending.playing=true;clearCinemaTimers();stopSpeak();
+cinemaIdle.classList.add("hidden");
+watchBtn.disabled=true;watchAgainBtn.disabled=true;
+const prev=src.textContent;src.textContent=E.pause+" Playing\u2026";
+speak("",ENDING_PLAIN,src);
+let reduce=false;try{reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;}catch(err){}
+const lines=cinemaLines.querySelectorAll(".cline");const dots=cinemaDots.querySelectorAll(".cdot");
+lines.forEach(function(l){l.classList.add("hidden");});dots.forEach(function(d){d.classList.remove("on");});
+const step=reduce?0:1500,start=reduce?0:700;
+lines.forEach(function(l,i){cinemaTimers.push(window.setTimeout(function(){
+l.classList.remove("hidden");if(dots[i]){dots[i].classList.add("on");}
+if(i===lines.length-1){
+state.ending.playing=false;state.ending.watched=true;
+watchBtn.disabled=false;watchAgainBtn.disabled=false;src.textContent=prev;
+watchBtn.classList.add("hidden");watchAgainBtn.classList.remove("hidden");endingListenBtn.classList.remove("hidden");
+opinionBox.classList.remove("hidden");renderOpinion();}},start+i*step));});}
+function renderOpinion(){
+opinionOpts.replaceChildren();
+OPINION_OPTS.forEach(function(o,i){const b=document.createElement("button");b.type="button";b.className="opt-btn";b.dataset.opn=String(i);b.textContent=o;
+if(state.ending.opinion!==null){b.disabled=true;b.classList.add(i===state.ending.opinion?"is-ok":"is-dim");}
+opinionOpts.appendChild(b);});
+if(state.ending.opinion!==null){
+opinionFb.replaceChildren();
+const ok=document.createElement("div");ok.className="note-ok";ok.innerHTML="<b>Thanks for your opinion!</b> "+E.mic+" There's no right answer — now say why.";
+opinionFb.appendChild(ok);
+if(state.pred17!==null){const pr=document.createElement("p");pr.className="proof";pr.innerHTML="<span>Your Q17 guess</span>\u201C"+Q17.opts[state.pred17]+"\u201D — were you close?";opinionFb.appendChild(pr);}
+const m1=document.createElement("div");m1.className="note-ok";m1.style.marginTop="8px";
+m1.appendChild(speakBtn("I think it was a good ending because it was a big surprise. I didn't expect a thief!","Listen to model opinion 1"));
+const s1=document.createElement("span");s1.textContent=" I think it was a good ending because it was a big surprise. I didn't expect a thief!";m1.appendChild(s1);
+opinionFb.appendChild(m1);
+const m2=document.createElement("div");m2.className="note-ok";m2.style.marginTop="8px";
+m2.appendChild(speakBtn("I don't think it was a good ending because poor David lost his things!","Listen to model opinion 2"));
+const s2=document.createElement("span");s2.textContent=" I don't think it was a good ending because poor David lost his things!";m2.appendChild(s2);
+opinionFb.appendChild(m2);
+opinionFb.classList.remove("hidden");}
+else{opinionFb.classList.add("hidden");}}
+
+function buildG6(){g6Blocks.replaceChildren();G6.forEach(function(blk){const card=document.createElement("div");card.className="card";
+const head=document.createElement("div");head.className="task-head";head.innerHTML='<span class="audio-badge">'+E.sound+" "+blk.n+"</span><h3>"+blk.title+"</h3>";
+const lb=document.createElement("button");lb.type="button";lb.className="btn-ghost btn-small";lb.textContent=E.sound+" Listen to all";
+lb.addEventListener("click",function(ev){togglePartListen(ev.currentTarget,blk.plain);});head.appendChild(lb);card.appendChild(head);
+const ins=document.createElement("p");ins.className="g6-instr";ins.textContent="Listen and repeat the examples. Then read the rules.";card.appendChild(ins);
+const recording=document.createElement("audio");recording.className="sb-media";recording.controls=true;recording.preload="none";
+recording.src="./assets/audio/vers2/EF_5e_Beginner_SB_"+blk.n.replace(".",".0")+".mp3";
+recording.setAttribute("aria-label","Track "+blk.n+": "+blk.title);card.appendChild(recording);
+const wrap=document.createElement("div");wrap.className="table-wrap";const tb=document.createElement("table");
+tb.innerHTML='<tr><th class="row-sign">+</th><th class="row-sign">\u2013</th></tr>';
+blk.rows.forEach(function(r){const tr=document.createElement("tr");[r[0],r[1]].forEach(function(h){const td=document.createElement("td");const cell=document.createElement("div");cell.className="ex-cell";cell.appendChild(speakBtn(stripHtml(h),"Listen to the example"));const sp=document.createElement("span");sp.innerHTML=h;cell.appendChild(sp);td.appendChild(cell);tr.appendChild(td);});tb.appendChild(tr);});
+wrap.appendChild(tb);card.appendChild(wrap);
+const qw=document.createElement("div");qw.className="table-wrap";qw.style.marginTop="10px";const qt=document.createElement("table");
+qt.innerHTML="<tr><th>Questions</th><th>Answers</th></tr>";
+blk.qa.forEach(function(r){const tr=document.createElement("tr");r.forEach(function(h){const td=document.createElement("td");const cell=document.createElement("div");cell.className="ex-cell";cell.appendChild(speakBtn(stripHtml(h),"Listen to the example"));const sp=document.createElement("span");sp.innerHTML=h;cell.appendChild(sp);td.appendChild(cell);tr.appendChild(td);});qt.appendChild(tr);});
+qw.appendChild(qt);card.appendChild(qw);
+const rule=document.createElement("div");rule.className="note-warn g6-rule";rule.innerHTML="<b>Rule:</b> "+blk.rule;card.appendChild(rule);
+g6Blocks.appendChild(card);});}
+
+function qPerfect(item,s){return s.done&&s.picks.length===item.need&&item.correct.every(function(w){return s.picks.indexOf(w)>=0;});}
+function renderQuizAll(){
+quizBlocks.replaceChildren();
+QUIZ1.forEach(function(q){
+const st=state.quiz.q[q.id];const perfect=qPerfect(q,st);
+const block=document.createElement("div");block.className="quiz-block";
+const head=document.createElement("div");head.className="quiz-head";
+const letter=document.createElement("span");letter.className="quiz-letter"+(st.done?(perfect?" ok":" warn"):"");letter.textContent=q.letter;
+const prompt=document.createElement("p");prompt.className="quiz-prompt";prompt.textContent=q.prompt;
+const need=document.createElement("span");need.className="quiz-need";need.textContent=st.done?(perfect?"✓":"✗"):("Tap "+q.need);
+head.appendChild(letter);head.appendChild(prompt);head.appendChild(need);block.appendChild(head);
+const bank=document.createElement("div");bank.className="quiz-bank";
+REG_BANK.forEach(function(w){const b=document.createElement("button");b.type="button";b.dataset.qchip=w;b.dataset.q=q.id;b.textContent=w;b.disabled=st.done;
+let cls="qchip";
+if(st.done){if(q.correct.indexOf(w)>=0){cls+=st.picks.indexOf(w)>=0?" ok":" reveal";}else if(st.picks.indexOf(w)>=0){cls+=" warn";}}
+else if(st.picks.indexOf(w)>=0){cls+=" picked";}
+b.className=cls;bank.appendChild(b);});
+block.appendChild(bank);
+const fb=document.createElement("p");fb.className="fb-line";fb.setAttribute("aria-live","polite");
+if(st.done){fb.className="fb-line "+(perfect?"ok":"warn");
+const txt=document.createElement("span");txt.textContent=(perfect?"✓ Correct! ":"Answers: ")+q.model;fb.appendChild(txt);
+fb.appendChild(speakBtn(q.say,"Listen to the answers"));}
+else{fb.textContent=st.picks.length?("Picked "+st.picks.length+" of "+q.need+" — tap a chip again to unpick."):"Tap your answer in the list above.";}
+block.appendChild(fb);quizBlocks.appendChild(block);});
+const allDone=QUIZ1.every(function(q){return state.quiz.q[q.id].done;});
+if(allDone){let n=0;QUIZ1.forEach(function(q){if(qPerfect(q,state.quiz.q[q.id])){n++;}});
+quizSum.className="fb-line ok";quizSum.textContent=E.party+" Regular verbs finished: "+n+"/3 perfect. Now match the irregular verbs below!";}
+else{quizSum.className="fb-line";quizSum.textContent="";}}
+function pickQuizChip(qid,w){const q=QUIZ1.find(function(x){return x.id===qid;});const st=state.quiz.q[qid];if(!q||st.done){return;}
+const at=st.picks.indexOf(w);
+if(at>=0){st.picks.splice(at,1);}
+else{if(st.picks.length>=q.need){return;}st.picks.push(w);if(st.picks.length===q.need){st.done=true;}}
+renderQuizAll();}
+function renderMatch(){
+matchBase.replaceChildren();
+MATCH.forEach(function(p){const st=state.quiz.match.done[p.base];const b=document.createElement("button");b.type="button";b.dataset.mbase=p.base;
+b.className="mbase"+(st?(st.ok?" ok":" warn"):(state.quiz.match.sel===p.base?" sel":""));
+b.disabled=!!st;
+b.innerHTML=p.base+(st?' <span class="mres">→ '+p.past+'</span>':"");
+matchBase.appendChild(b);});
+matchPool.replaceChildren();
+const used=MATCH.filter(function(p){return state.quiz.match.done[p.base];}).map(function(p){return p.past;});
+MATCH_POOL.forEach(function(w){if(used.indexOf(w)>=0){return;}
+const b=document.createElement("button");b.type="button";b.className="mpast";b.dataset.mpast=w;b.textContent=w;matchPool.appendChild(b);});
+const n=Object.keys(state.quiz.match.done).length;
+if(n===MATCH.length){let ok=0;MATCH.forEach(function(p){const s=state.quiz.match.done[p.base];if(s&&s.ok){ok++;}});
+quizFb2.className="fb-line ok";quizFb2.textContent=E.party+" All matched! "+ok+"/8 correct on the first tap.";}}
+function pickBase(base){if(state.quiz.match.done[base]){return;}
+state.quiz.match.sel=state.quiz.match.sel===base?null:base;
+renderMatch();
+if(state.quiz.match.sel){quizFb2.className="fb-line";quizFb2.textContent="Now tap the past form of "+base+".";}
+else{quizFb2.className="fb-line";quizFb2.textContent="";}}
+function pickPast(w){const sel=state.quiz.match.sel;
+if(!sel||state.quiz.match.done[sel]){quizFb2.className="fb-line warn";quizFb2.textContent="Pick a verb on the left first!";return;}
+const p=MATCH.find(function(x){return x.base===sel;});const ok=w===p.past;
+state.quiz.match.done[sel]={ok:ok};state.quiz.match.sel=null;
+quizFb2.className="fb-line "+(ok?"ok":"warn");quizFb2.replaceChildren();
+const txt=document.createElement("span");txt.textContent=(ok?"✓ ":"Almost! ")+p.base+" → "+p.past;
+quizFb2.appendChild(txt);quizFb2.appendChild(speakBtn(p.base+", "+p.past,"Listen to the pair"));
+renderMatch();}
+function resetQuiz(){state.quiz={q:{qa:{picks:[],done:false},qb:{picks:[],done:false},qc:{picks:[],done:false}},match:{done:{},sel:null}};
+quizFb2.className="fb-line";quizFb2.textContent="";renderQuizAll();renderMatch();}
+
+function renderMCQGroup(g){const cfg=MCQ_GROUPS[g];const cont=$(cfg.el);cont.replaceChildren();
+cfg.items.forEach(function(item){const box=document.createElement("div");box.className="check-item";box.dataset.mcq=item.id;
+let opts="";item.opts.forEach(function(o,i){opts+='<button type="button" class="opt-btn" data-opt data-g="'+g+'" data-id="'+item.id+'" data-idx="'+i+'">'+o+'</button>';});
+box.innerHTML='<p class="check-kind">'+item.kind+'</p><p class="check-q">'+(item.emoji?item.emoji+" ":"")+item.q+'</p><div>'+opts+'</div><div class="check-fb hidden" data-fb="'+item.id+'" aria-live="polite"></div>';
+cont.appendChild(box);});}
+function answerMCQ(g,id,idx,cont){const store=state.mcq[g];if(store[id]!==undefined){return;}
+const item=MCQ_GROUPS[g].items.find(function(c){return c.id===id;});if(!item){return;}
+store[id]=idx;
+const box=cont.querySelector('[data-mcq="'+id+'"]');
+box.querySelectorAll("[data-opt]").forEach(function(b){const k=Number(b.dataset.idx);b.disabled=true;
+if(k===item.a){b.classList.add("is-ok");}else if(k===idx){b.classList.add("is-warn");shakeEl(b);}else{b.classList.add("is-dim");}});
+const right=idx===item.a;const fb=box.querySelector("[data-fb]");
+const lbl=g==="facts"?"The fact":(g.charAt(0)==="p"?"Proof from the story":"The rule");
+fb.innerHTML=(right?'<div class="note-ok"><b>Correct!</b> ✓ '+item.opts[item.a]+'</div>':'<div class="note-warn"><b>Not quite.</b> Answer: '+item.opts[item.a]+'</div>')+'<p class="proof"><span>'+lbl+'</span>'+item.proof+'</p>';
+fb.classList.remove("hidden");updateScores();}
+function earnedMCQ(g){const store=state.mcq[g];let t=0;MCQ_GROUPS[g].items.forEach(function(it){if(store[it.id]===it.a){t++;}});return t;}
+function bindMCQ(cont,g){cont.addEventListener("click",function(ev){const b=ev.target.closest("[data-opt]");if(b&&!b.disabled){answerMCQ(g,b.dataset.id,Number(b.dataset.idx),cont);}});}
+
+function buildVocab(){spellGrid.replaceChildren();
+SPELL_GROUPS.forEach(function(gr){const card=document.createElement("div");card.className="rule-card";
+card.innerHTML='<p class="rule-title">'+gr.rule+'</p><p class="rule-note">'+gr.note+'</p>';
+gr.items.forEach(function(id){const w=WORDS.find(function(x){return x.id===id;});
+const chip=document.createElement("div");chip.className="verb-chip";
+const txt=document.createElement("span");txt.innerHTML=w.id+' <span class="vc-arrow">→</span> <b>'+w.past+'</b>';
+chip.appendChild(txt);chip.appendChild(speakBtn(w.past,"Listen to "+w.past));card.appendChild(chip);});
+spellGrid.appendChild(card);});
+soundCols.replaceChildren();
+ED_SOUND.forEach(function(col){const c=document.createElement("div");c.className="sound-col";
+c.innerHTML='<div class="sound-head">'+col.label+'<small>'+col.note+'</small></div>';
+const body=document.createElement("div");body.className="sound-body";
+col.words.forEach(function(w){const chip=document.createElement("div");chip.className="verb-chip";
+const txt=document.createElement("span");txt.innerHTML="<b>"+w+"</b>";chip.appendChild(txt);chip.appendChild(speakBtn(w,"Listen to "+w));body.appendChild(chip);});
+c.appendChild(body);soundCols.appendChild(c);});
+flipGrid.replaceChildren();
+WORDS.filter(function(w){return w.type==="irregular";}).forEach(function(w){const card=document.createElement("button");card.type="button";card.className="flip-card";card.dataset.flip=w.id;card.setAttribute("aria-expanded","false");
+const front=document.createElement("span");front.className="flip-front";front.innerHTML='<span class="ff-e">'+w.emoji+'</span><span class="ff-w">'+w.id+'</span><span class="ff-h">tap to see the past</span>';
+const back=document.createElement("span");back.className="flip-back hidden";
+const bw=document.createElement("span");bw.className="fb-w";bw.textContent=w.past;
+const bi=document.createElement("span");bi.className="fb-ipa";bi.textContent=w.ipaPast;
+back.appendChild(bw);back.appendChild(bi);back.appendChild(speakBtn(w.past,"Listen to "+w.past));
+card.appendChild(front);card.appendChild(back);flipGrid.appendChild(card);});}
+function setFlip(card,show){card.querySelector(".flip-front").classList.toggle("hidden",show);card.querySelector(".flip-back").classList.toggle("hidden",!show);card.setAttribute("aria-expanded",show?"true":"false");}
+
+function renderSort(){sortTray.replaceChildren();
+["t","d","id"].forEach(function(b){$("bkt-"+b).replaceChildren();});
+SORT.forEach(function(it){const st=state.sort[it.w];
+if(st){const sp=document.createElement("span");sp.className="placed "+(st.ok?"ok":"warn");sp.textContent=it.w;$("bkt-"+it.b).appendChild(sp);}
+else{const b=document.createElement("button");b.type="button";b.className="sort-chip"+(state.selChip===it.w?" selected":"");b.dataset.schip=it.w;b.textContent=it.w;b.setAttribute("aria-pressed",state.selChip===it.w?"true":"false");sortTray.appendChild(b);}});
+const placed=Object.keys(state.sort).length;
+if(placed===SORT.length){let ok=0;SORT.forEach(function(it){if(state.sort[it.w]&&state.sort[it.w].ok){ok++;}});
+sortFb.className="fb-line ok";sortFb.textContent=E.party+" Sorted! "+ok+"/8 correct on the first tap.";}}
+function placeChip(bucket){if(!state.selChip){sortFb.className="fb-line warn";sortFb.textContent="Pick a verb from the tray first!";return;}
+const it=SORT.find(function(x){return x.w===state.selChip;});if(!it||state.sort[it.w]){return;}
+const ok=it.b===bucket;state.sort[it.w]={ok:ok};state.selChip=null;
+const lbl=ED_SOUND.find(function(c){return c.b===it.b;}).label;
+sortFb.className="fb-line "+(ok?"ok":"warn");
+sortFb.textContent=ok?"✓ "+it.w+" → "+lbl:"Almost! "+it.w+" goes to "+lbl+".";
+renderSort();updateScores();}
+function buildTyped(){typedList.replaceChildren();typedDone.textContent="";typedDone.className="fb-line";
+WORDS.filter(function(w){return w.type==="irregular";}).forEach(function(w){const row=document.createElement("div");row.className="type-row";row.dataset.trow=w.id;
+row.innerHTML='<span class="tr-e">'+w.emoji+'</span><span class="tr-w">'+w.id+'<em>'+w.ipa+'</em></span><input class="type-input" data-typed="'+w.id+'" aria-label="past form of '+w.id+'" placeholder="past…" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" class="btn-ghost btn-small" data-tcheck="'+w.id+'">Check</button><span class="gap-fb" data-tfb="'+w.id+'"></span>';
+typedList.appendChild(row);});}
+function checkTyped(id){if(state.typed[id]){return;}
+const w=WORDS.find(function(x){return x.id===id;});const row=typedList.querySelector('[data-trow="'+id+'"]');
+const input=row.querySelector("[data-typed]");const btn=row.querySelector("[data-tcheck]");const fb=row.querySelector("[data-tfb]");
+const val=norm(input.value);
+if(!val){shakeEl(input);fb.className="gap-fb warn";fb.textContent="Write the past form first.";return;}
+const ok=val===w.past;state.typed[id]={ok:ok,val:val};
+input.disabled=true;btn.disabled=true;input.classList.add(ok?"ok":"warn");
+fb.className="gap-fb "+(ok?"ok":"warn");fb.textContent=(ok?"✓ ":"Answer: ")+w.past+" "+w.ipaPast;
+fb.appendChild(speakBtn(w.past,"Listen to "+w.past));
+const done=Object.keys(state.typed).length;
+if(done===8){let t=0;Object.keys(state.typed).forEach(function(k){if(state.typed[k].ok){t++;}});
+typedDone.className="fb-line ok";typedDone.textContent=E.party+" All 8 written! "+t+"/8 correct.";}
+updateScores();}
+
+function buildGaps(key){const cfg=GAPSETS[key];const body=$(cfg.body);body.replaceChildren();
+cfg.paras.forEach(function(par){const p=document.createElement("p");
+par.forEach(function(seg){if(typeof seg==="string"){p.appendChild(document.createTextNode(seg));return;}
+const gap=document.createElement("span");gap.className="gap";gap.dataset.gapkey=key;gap.dataset.gapid=seg.id;
+if(seg.form){const badge=document.createElement("span");badge.className="gap-badge";badge.textContent=seg.form;gap.appendChild(badge);}
+const input=document.createElement("input");input.className="gap-input";input.dataset.ginput=seg.id;input.dataset.gkey=key;input.setAttribute("aria-label","answer");input.placeholder="\u2026";input.autocomplete="off";input.autocapitalize="off";input.spellcheck=false;
+const hint=document.createElement("span");hint.className="gap-verb";hint.textContent=seg.hint||("("+seg.verb+")");
+const check=document.createElement("button");check.type="button";check.className="gap-check";check.dataset.gcheck=seg.id;check.dataset.gkey=key;check.textContent="\u2713";check.setAttribute("aria-label","Check answer");
+const fb=document.createElement("span");fb.className="gap-fb";fb.dataset.gfb=seg.id;fb.dataset.gkey=key;
+gap.appendChild(input);gap.appendChild(hint);gap.appendChild(check);gap.appendChild(fb);p.appendChild(gap);});
+body.appendChild(p);});}
+function findSeg(key,id){let f=null;GAPSETS[key].paras.forEach(function(par){par.forEach(function(s){if(typeof s!=="string"&&s.id===id){f=s;}});});return f;}
+function checkGap(key,id){const st=state.sg[key];if(st[id]){return;}
+const seg=findSeg(key,id);const body=$(GAPSETS[key].body);const gap=body.querySelector('[data-gapkey="'+key+'"][data-gapid="'+id+'"]');
+const input=gap.querySelector("[data-ginput]");const btn=gap.querySelector("[data-gcheck]");const fb=gap.querySelector("[data-gfb]");
+const val=norm(input.value);
+if(!val){shakeEl(input);fb.className="gap-fb warn";fb.textContent="Write the verb first.";return;}
+const ok=seg.accept.indexOf(val)>=0;st[id]={ok:ok,val:val};
+input.disabled=true;btn.disabled=true;input.classList.add(ok?"ok":"warn");
+fb.className="gap-fb "+(ok?"ok":"warn");fb.textContent=ok?"\u2713":"\u2192 "+seg.accept[0];
+if(key==="italy"){const done=Object.keys(st).length;if(done===28){let t=0;Object.keys(st).forEach(function(k){if(st[k].ok){t++;}});
+const dn=$(GAPSETS.italy.done);dn.className="fb-line ok";dn.textContent=E.ice+" Story complete! "+t+"/28 correct.";}
+updateScores();}
+else{updateHw();}}
+function buildTyped2(key){const cfg=TYPEDSETS[key];const cont=$(cfg.el);cont.replaceChildren();
+cfg.items.forEach(function(it){const row=document.createElement("div");row.className="type-row";row.dataset.t2row=it.id;row.dataset.t2key=key;
+row.innerHTML='<span class="tr-w">'+it.prompt+'</span><input class="type-input" data-t2input="'+it.id+'" data-t2key="'+key+'" aria-label="past form" placeholder="past\u2026" autocomplete="off" autocapitalize="off" spellcheck="false"><button type="button" class="btn-ghost btn-small" data-t2check="'+it.id+'" data-t2key="'+key+'">Check</button><span class="gap-fb" data-t2fb="'+it.id+'" data-t2key="'+key+'"></span>';
+cont.appendChild(row);});}
+function checkTyped2(key,id){const st=state.typed2[key];if(st[id]){return;}
+const it=TYPEDSETS[key].items.find(function(x){return x.id===id;});const cont=$(TYPEDSETS[key].el);
+const row=cont.querySelector('[data-t2key="'+key+'"][data-t2row="'+id+'"]');
+const input=row.querySelector("[data-t2input]");const btn=row.querySelector("[data-t2check]");const fb=row.querySelector("[data-t2fb]");
+const val=norm(input.value);
+if(!val){shakeEl(input);fb.className="gap-fb warn";fb.textContent="Write the past form first.";return;}
+const ok=it.accept.indexOf(val)>=0;st[id]={ok:ok};
+input.disabled=true;btn.disabled=true;input.classList.add(ok?"ok":"warn");
+fb.className="gap-fb "+(ok?"ok":"warn");fb.textContent=(ok?"\u2713 ":"Answer: ")+it.model;
+updateHw();}
+function renderSort2(){sort2Tray.replaceChildren();["horse","phone","egg"].forEach(function(b){$("hwb-"+b).replaceChildren();});
+HW2A.forEach(function(it){const st=state.sort2[it.w];
+if(st){const sp=document.createElement("span");sp.className="placed "+(st.ok?"ok":"warn");sp.textContent=it.w;$("hwb-"+it.b).appendChild(sp);}
+else{const b=document.createElement("button");b.type="button";b.className="sort-chip"+(state.sel2===it.w?" selected":"");b.dataset.s2chip=it.w;b.textContent=it.w;sort2Tray.appendChild(b);}});
+const placed=Object.keys(state.sort2).length;
+if(placed===HW2A.length){let ok=0;HW2A.forEach(function(it){if(state.sort2[it.w]&&state.sort2[it.w].ok){ok++;}});
+sort2Fb.className="fb-line ok";sort2Fb.textContent=E.party+" Sorted! "+ok+"/6 correct.";}
+updateHw();}
+function place2(bucket){if(!state.sel2){sort2Fb.className="fb-line warn";sort2Fb.textContent="Pick a word first!";return;}
+const it=HW2A.find(function(x){return x.w===state.sel2;});if(!it||state.sort2[it.w]){return;}
+const ok=it.b===bucket;state.sort2[it.w]={ok:ok};state.sel2=null;
+sort2Fb.className="fb-line "+(ok?"ok":"warn");sort2Fb.textContent=ok?"\u2713 "+it.w:"Almost! "+it.w+" goes to "+it.b+".";
+renderSort2();}
+function buildPersonal(){hw1bList.replaceChildren();
+HW1B.forEach(function(it){const st=state.personal[it.id];const row=document.createElement("div");row.className="p-row";row.dataset.prow=it.id;
+const head=document.createElement("div");head.className="p-head";
+const pr=document.createElement("span");pr.className="p-prompt";pr.textContent=it.prompt;
+const plus=document.createElement("button");plus.type="button";plus.className="pmode"+(st.mode==="+"?" on":"");plus.dataset.pmode=it.id;plus.dataset.pval="+";plus.textContent="+";
+const minus=document.createElement("button");minus.type="button";minus.className="pmode"+(st.mode==="-"?" on":"");minus.dataset.pmode=it.id;minus.dataset.pval="-";minus.textContent="\u2013";
+head.appendChild(pr);head.appendChild(plus);head.appendChild(minus);row.appendChild(head);
+const line=document.createElement("div");line.className="p-line";
+const input=document.createElement("input");input.className="p-input";input.dataset.pinput=it.id;input.placeholder="Write your sentence\u2026";input.autocomplete="off";input.autocapitalize="off";input.spellcheck=false;
+const check=document.createElement("button");check.type="button";check.className="btn-ghost btn-small";check.dataset.pcheck=it.id;check.textContent="Check";
+line.appendChild(input);line.appendChild(check);row.appendChild(line);
+const fb=document.createElement("span");fb.className="gap-fb";fb.dataset.pfb=it.id;row.appendChild(fb);
+hw1bList.appendChild(row);});}
+function checkPersonal(id){const st=state.personal[id];if(st.done){return;}
+const it=HW1B.find(function(x){return x.id===id;});const row=hw1bList.querySelector('[data-prow="'+id+'"]');
+const input=row.querySelector("[data-pinput]");const fb=row.querySelector("[data-pfb]");
+const val=norm(input.value);
+if(!val){shakeEl(input);fb.className="gap-fb warn";fb.textContent="Write your sentence first.";return;}
+const hasTime=val.indexOf(it.time)>=0;
+const ok=hasTime&&(st.mode==="+"?new RegExp("\\b"+it.past+"\\b").test(val):(val.indexOf("didn't "+it.base)>=0||val.indexOf("did not "+it.base)>=0));
+st.done=true;st.ok=ok;input.disabled=true;row.querySelector("[data-pcheck]").disabled=true;
+row.querySelectorAll("[data-pmode]").forEach(function(b){b.disabled=true;});
+input.classList.add(ok?"ok":"warn");
+fb.className="gap-fb "+(ok?"ok":"warn");
+fb.textContent=(ok?"\u2713 Nice! ":"Model: ")+(st.mode==="+"?it.modelP:it.modelN);
+updateHw();}
+function buildSent(){hw3cList.replaceChildren();
+HW3C.forEach(function(it){const row=document.createElement("div");row.className="s-row";row.dataset.srow=it.id;
+const pr=document.createElement("p");pr.className="check-q";pr.textContent=it.prompt;row.appendChild(pr);
+const line=document.createElement("div");line.className="p-line";
+const input=document.createElement("input");input.className="p-input wide";input.dataset.sinput=it.id;input.placeholder="Write the sentence\u2026";input.autocomplete="off";input.autocapitalize="off";input.spellcheck=false;
+const check=document.createElement("button");check.type="button";check.className="btn-ghost btn-small";check.dataset.scheck=it.id;check.textContent="Check";
+line.appendChild(input);line.appendChild(check);row.appendChild(line);
+const fb=document.createElement("span");fb.className="gap-fb";fb.dataset.sfb=it.id;row.appendChild(fb);
+hw3cList.appendChild(row);});}
+function checkSent(id){const st=state.sent[id];if(st){return;}
+const it=HW3C.find(function(x){return x.id===id;});const row=hw3cList.querySelector('[data-srow="'+id+'"]');
+const input=row.querySelector("[data-sinput]");const fb=row.querySelector("[data-sfb]");
+const val=norm(input.value);
+if(!val){shakeEl(input);fb.className="gap-fb warn";fb.textContent="Write the sentence first.";return;}
+const ok=it.accept.indexOf(val)>=0;state.sent[id]={ok:ok};
+input.disabled=true;row.querySelector("[data-scheck]").disabled=true;input.classList.add(ok?"ok":"warn");
+fb.className="gap-fb "+(ok?"ok":"warn");fb.textContent=(ok?"\u2713 ":"Model: ")+it.model;
+updateHw();}
+function updateHw(){let n=0;
+["hw1a","hw3a"].forEach(function(k){n+=Object.keys(state.typed2[k]).length;});
+n+=Object.keys(state.personal).filter(function(k){return state.personal[k].done;}).length;
+n+=Object.keys(state.sort2).length;
+n+=Object.keys(state.sent).length;
+["hw3b","hw3d","hw4"].forEach(function(k){n+=Object.keys(state.sg[k]).length;});
+hwChip.textContent="Done "+n+"/66";}
+
+function buildConvs(){convList.replaceChildren();
+CONVS.forEach(function(cv){const card=document.createElement("div");card.className="conv-card";
+let html='<p class="conv-title">'+cv.title+'</p>';
+cv.lines.forEach(function(line){html+='<div class="conv-line"><span class="sp-badge">'+line.sp+'</span><span class="conv-txt">';
+line.parts.forEach(function(part){if(typeof part==="string"){html+=part;}
+else{html+='<span class="gap-opts" data-gap="'+part.g+'">';
+part.opts.forEach(function(o,i){html+='<button type="button" class="gap-opt" data-gopt="'+part.g+'" data-gi="'+i+'">'+o+'</button>';});
+html+='</span>';}});
+html+='</span></div>';});
+card.innerHTML=html;convList.appendChild(card);});}
+function findGap(id){let found=null;CONVS.forEach(function(cv){cv.lines.forEach(function(l){l.parts.forEach(function(p){if(typeof p!=="string"&&p.g===id){found=p;}});});});return found;}
+function answerGap(id,idx){if(state.gaps[id]!==undefined){return;}
+const gap=findGap(id);if(!gap){return;}
+state.gaps[id]=idx;
+const wrap=convList.querySelector('[data-gap="'+id+'"]');
+wrap.querySelectorAll("[data-gopt]").forEach(function(b){const k=Number(b.dataset.gi);b.disabled=true;
+if(k===gap.a){b.classList.add("is-ok");}else if(k===idx){b.classList.add("is-warn");shakeEl(b);}else{b.classList.add("is-dim");}});
+if(idx!==gap.a){const m=document.createElement("span");m.className="model-inline";m.textContent="→ "+gap.opts[gap.a];wrap.appendChild(m);}
+updateScores();}
+function buildOrder(){orderList.replaceChildren();
+ORDERQ.forEach(function(q){const card=document.createElement("div");card.className="order-card";card.dataset.ocard=q.id;
+card.innerHTML='<p class="conv-title">Question '+q.id.slice(1)+'<span class="order-tag">'+q.tag+'</span></p><p class="order-hint">('+q.hint+')</p><div class="order-answer" data-oans="'+q.id+'"></div><div class="order-pool" data-opool="'+q.id+'"></div><p class="fb-line" data-ofb="'+q.id+'" aria-live="polite"></p>';
+const clear=document.createElement("button");clear.type="button";clear.className="btn-ghost btn-small";clear.dataset.oclear=q.id;clear.textContent="Clear";clear.style.marginTop="8px";
+card.appendChild(clear);orderList.appendChild(card);renderOrder(q.id);});}
+function renderOrder(id){const q=ORDERQ.find(function(x){return x.id===id;});const st=state.order[id];
+const ans=orderList.querySelector('[data-oans="'+id+'"]');const pool=orderList.querySelector('[data-opool="'+id+'"]');
+const fb=orderList.querySelector('[data-ofb="'+id+'"]');const clear=orderList.querySelector('[data-oclear="'+id+'"]');
+ans.replaceChildren();pool.replaceChildren();
+ans.classList.toggle("ok",st.done&&st.ok);ans.classList.toggle("warn",st.done&&!st.ok);
+if(st.placed.length===0){const em=document.createElement("span");em.className="order-empty";em.textContent="Tap the words below in order…";ans.appendChild(em);}
+st.placed.forEach(function(idx,pos){const b=document.createElement("button");b.type="button";b.className="word-chip in-answer";b.dataset.ochip=id;b.dataset.pos=String(pos);b.textContent=q.target[idx];b.disabled=st.done;ans.appendChild(b);});
+q.pool.forEach(function(idx){if(st.placed.indexOf(idx)>=0){return;}
+const b=document.createElement("button");b.type="button";b.className="word-chip";b.dataset.opick=id;b.dataset.idx=String(idx);b.textContent=q.target[idx];b.disabled=st.done;pool.appendChild(b);});
+clear.disabled=st.done||st.placed.length===0;
+if(st.done){fb.className="fb-line "+(st.ok?"ok":"warn");
+fb.textContent=st.ok?"✓ Perfect word order! +1 point":"Model answer: "+q.target.join(" ");}}
+function orderPick(id,idx){const st=state.order[id];if(st.done){return;}
+const q=ORDERQ.find(function(x){return x.id===id;});
+st.placed.push(idx);
+if(st.placed.length===q.target.length){st.done=true;
+st.ok=st.placed.map(function(i){return q.target[i];}).join(" ")===q.target.join(" ");
+updateScores();}
+renderOrder(id);}
+function orderUndo(id,pos){const st=state.order[id];if(st.done){return;}st.placed.splice(pos,1);renderOrder(id);}
+
+function renderDemo(key){const d=DEMOS[key];const qu=state.demo[key];
+const chips=$(key==="d1"?"demo1Chips":"demo2Chips");const btn=$(key==="d1"?"demo1Btn":"demo2Btn");const cap=$(key==="d1"?"demo1Cap":"demo2Cap");
+chips.replaceChildren();
+(qu?d.qu:d.st).forEach(function(pair){const sp=document.createElement("span");sp.className="wchip"+(pair[1]?" "+pair[1]:"");sp.textContent=pair[0];chips.appendChild(sp);});
+btn.textContent=qu?d.btnQu:d.btnSt;cap.textContent=qu?d.capQu:d.capSt;}
+
+function pickBonus(){const bank=BONUS_BANK.slice();
+for(let i=bank.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const tmp=bank[i];bank[i]=bank[j];bank[j]=tmp;}
+MCQ_GROUPS.bonus.items=bank.slice(0,6);}
+function buildResults(){resMax.textContent=String(TOTAL_MAX);
+resBars.replaceChildren();
+[["Lead-in","s3","bf1"],["Vocab practice","s5","bf2"],["Grammar practice","s7","bf3"],["World facts","s9","bf5"],["Mixed challenge","s10","bf6"]].forEach(function(row){
+const div=document.createElement("div");div.className="bar-row";
+div.innerHTML='<span class="bar-name">'+row[0]+'</span><span class="bar-track"><span class="bar-fill '+row[2]+'" data-bar="'+row[1]+'"></span></span><span class="bar-val" data-barval="'+row[1]+'">0/'+MAX[row[1]]+'</span>';
+resBars.appendChild(div);});}
+function sectionEarned(){
+const s3=earnedMCQ("p1")+earnedMCQ("p2")+earnedMCQ("p3")+earnedMCQ("p4");
+let sortOk=0;SORT.forEach(function(it){if(state.sort[it.w]&&state.sort[it.w].ok){sortOk++;}});
+let typedOk=0;Object.keys(state.typed).forEach(function(k){if(state.typed[k].ok){typedOk++;}});
+const s5=sortOk+typedOk+earnedMCQ("spell");
+let gapsOk=0;Object.keys(state.gaps).forEach(function(id){const g=findGap(id);if(g&&state.gaps[id]===g.a){gapsOk++;}});
+let orderOk=0;ORDERQ.forEach(function(q){if(state.order[q.id].done&&state.order[q.id].ok){orderOk++;}});
+let italyOk=0;Object.keys(state.sg.italy).forEach(function(k){if(state.sg.italy[k].ok){italyOk++;}});
+const s7=gapsOk+orderOk+earnedMCQ("trans")+italyOk;
+const s9=earnedMCQ("facts");const s10=earnedMCQ("bonus");
+return{s3:s3,s5:s5,s7:s7,s9:s9,s10:s10,total:s3+s5+s7+s9+s10};}
+function updateScores(){const e=sectionEarned();
+scoreChip3.textContent="Score: "+e.s3+"/16";
+s5chip.textContent="Score: "+e.s5+"/19";
+s7chip.textContent="Score: "+e.s7+"/49";
+s9chip.textContent="Score: "+e.s9+"/4";
+s10chip.textContent="Score: "+e.s10+"/6";
+footScore.textContent="Score "+e.total+"/"+TOTAL_MAX;
+if(e.total>lastTotal){footScore.classList.remove("bump");void footScore.offsetWidth;footScore.classList.add("bump");}
+lastTotal=e.total;
+const pct=Math.round(e.total/TOTAL_MAX*100);
+resPct.textContent=pct+"%";resEarned.textContent=String(e.total);
+donutFg.style.strokeDashoffset=String(326.73*(1-e.total/TOTAL_MAX));
+tierMsg.textContent=pct>=90?E.cup+" Outstanding! The past is yours.":pct>=70?E.party+" Great work! Keep the story alive.":pct>=50?E.strong+" Good progress — review and retry!":E.seed+" Every mistake is a step. Go again!";
+["s3","s5","s7","s9","s10"].forEach(function(k){const bar=resBars.querySelector('[data-bar="'+k+'"]');const val=resBars.querySelector('[data-barval="'+k+'"]');
+if(bar){bar.style.width=(e[k]/MAX[k]*100)+"%";}if(val){val.textContent=e[k]+"/"+MAX[k];}});
+resWords.replaceChildren();
+const learned=WORDS.filter(function(w){return state.learning.has(w.id);});
+resWordsHint.classList.toggle("hidden",learned.length>0);
+learned.forEach(function(w){const sp=document.createElement("span");sp.textContent="✓ "+w.id+" → "+w.past;resWords.appendChild(sp);});}
+function maybeConfetti(){try{if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){return;}}catch(err){return;}
+const e=sectionEarned();if(e.total/TOTAL_MAX<0.7){return;}
+confettiLayer.replaceChildren();
+for(let i=0;i<26;i++){const sp=document.createElement("span");sp.className="confetti cf"+(1+i%6);
+sp.style.left=(Math.random()*100)+"%";sp.style.animationDelay=(Math.random()*0.6)+"s";sp.style.animationDuration=(2+Math.random()*1.6)+"s";
+confettiLayer.appendChild(sp);}
+window.setTimeout(function(){confettiLayer.replaceChildren();},4200);}
+function downloadResults(){try{const e=sectionEarned();
+const lines=["Strangers on a train — Past simple (A2)","Results",
+"Lead-in: "+e.s3+"/16","Vocabulary practice: "+e.s5+"/19","Grammar practice: "+e.s7+"/49","World facts: "+e.s9+"/4","Mixed challenge: "+e.s10+"/6","TOTAL: "+e.total+"/"+TOTAL_MAX,
+"Words I'm learning: "+(Array.from(state.learning).join(", ")||"—")];
+const blob=new Blob([lines.join("\n")],{type:"text/plain"});
+const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="strangers-on-a-train-results.txt";
+document.body.appendChild(a);a.click();a.remove();window.setTimeout(function(){URL.revokeObjectURL(url);},1000);}catch(err){}}
+function restart(){pauseSourceMedia();const keepLearning=state.learning;const keepSound=state.sound;
+state=freshState();state.learning=keepLearning;state.sound=keepSound;lastTotal=0;
+HW1B.forEach(function(it){state.personal[it.id]={mode:"+",done:false,ok:false};});
+stopSpeak();clearCinemaTimers();
+pickBonus();["p1","p2","p3","p4","trans","spell","facts","bonus"].forEach(renderMCQGroup);renderQ17();
+buildCinema();renderOpinion();
+buildWarm();buildPredict();buildTyped();buildConvs();buildOrder();resetQuiz();
+["italy","hw3b","hw3d","hw4"].forEach(buildGaps);["hw1a","hw3a"].forEach(buildTyped2);
+buildPersonal();buildSent();state.sel2=null;sort2Fb.textContent="";sort2Fb.className="fb-line";renderSort2();
+story7Done.textContent="";story7Done.className="fb-line";
+sortFb.textContent="";sortFb.className="fb-line";renderSort();
+renderDemo("d1");renderDemo("d2");
+modelStoryBox.classList.add("hidden");modelStoryBtn.textContent="Tap to see a model story";
+writeModelBox.classList.add("hidden");writeCompareBtn.textContent="Compare with a model";writeBox.value="";
+flipGrid.querySelectorAll("[data-flip]").forEach(function(c){setFlip(c,false);});
+refreshBadges();updateHw();updateScores();go(1);}
+
+function openCard(id){const w=WORDS.find(function(x){return x.id===id;});if(!w){return;}
+currentWord=w;lastFocus=document.activeElement;
+vcVisual.replaceChildren(visualNode(w.id,w.emoji,"vc-emoji"));
+vcWord.innerHTML=w.id+' <span class="vc-arrow">→</span> <span class="vc-past">'+w.past+'</span>';
+vcSpeak.dataset.text=w.id;vcSpeak.dataset.key=w.id;
+vcIpa.innerHTML=w.ipa+' <span class="vc-arrow">→</span> '+w.ipaPast;
+vcPos.textContent="verb • "+w.type;
+vcRu.textContent=w.ru;vcRu.classList.add("hidden");vcTransBtn.textContent="View translation";
+vcDef.textContent=w.def;vcEx.replaceChildren();
+w.ex.forEach(function(sx){const row=document.createElement("div");row.className="vc-ex";
+row.appendChild(speakBtn(sx,"Listen to the example"));
+const p=document.createElement("p");p.innerHTML=highlightPast(sx,w.past);row.appendChild(p);vcEx.appendChild(row);});
+vcLearn.checked=state.learning.has(w.id);
+vocabModal.classList.remove("hidden");document.body.classList.add("modal-open");modalClose.focus();}
+function closeCard(){vocabModal.classList.add("hidden");document.body.classList.remove("modal-open");
+if(lastFocus&&typeof lastFocus.focus==="function"){lastFocus.focus();}}
+function go(n){pauseSourceMedia();state.sec=Math.min(10,Math.max(1,n));
+document.querySelectorAll(".lesson-section").forEach(function(sc){sc.classList.add("hidden");});
+const cur=$("sec-"+state.sec);cur.classList.remove("hidden");
+cur.classList.remove("enter");void cur.offsetWidth;cur.classList.add("enter");
+const meta=SECTIONS[state.sec-1];
+secLabel.textContent=meta.name+" • "+state.sec+"/10";
+progressFill.style.width=(state.sec*10)+"%";
+rail.querySelectorAll("[data-go]").forEach(function(d){d.classList.toggle("current",Number(d.dataset.go)===state.sec);});
+footerNav.classList.toggle("hidden",state.sec===1);
+backBtn.classList.toggle("hidden",state.sec<=1);
+nextBtn.classList.toggle("hidden",state.sec>=10);
+if(state.sec===10){updateScores();maybeConfetti();}
+window.scrollTo({top:0,behavior:"smooth"});}
+
+startBtn.addEventListener("click",function(){go(2);});
+backBtn.addEventListener("click",function(){go(state.sec-1);});
+nextBtn.addEventListener("click",function(){go(state.sec+1);});
+soundBtn.addEventListener("click",function(){setSound(!state.sound);});
+wlToggle.addEventListener("click",function(){state.expanded=!state.expanded;
+document.querySelectorAll(".wl-extra").forEach(function(el){el.classList.toggle("hidden",!state.expanded);});
+wlToggle.textContent=state.expanded?"Show first 12":"Show full list";
+wlToggle.setAttribute("aria-expanded",state.expanded?"true":"false");});
+document.querySelectorAll("[data-tab]").forEach(function(btn){btn.addEventListener("click",function(){
+const which=btn.dataset.tab;
+panelWordlist.classList.toggle("hidden",which!=="wordlist");
+panelGrammar.classList.toggle("hidden",which!=="grammar");
+document.querySelectorAll("[data-tab]").forEach(function(b){const on=b===btn;b.classList.toggle("active",on);b.setAttribute("aria-selected",on?"true":"false");});});});
+rail.addEventListener("click",function(ev){const d=ev.target.closest("[data-go]");if(d){go(Number(d.dataset.go));}});
+wlGrid.addEventListener("click",function(ev){const d=ev.target.closest("[data-word]");if(d){openCard(d.dataset.word);}});
+warmList.addEventListener("click",function(ev){const card=ev.target.closest("[data-warm]");if(!card){return;}
+const model=card.querySelector(".warm-model");const hint=card.querySelector(".warm-hint");
+const show=model.classList.contains("hidden");
+model.classList.toggle("hidden",!show);
+hint.textContent=show?"Tap again to hide":"Tap to see a model answer";
+card.setAttribute("aria-expanded",show?"true":"false");});
+predTiles.addEventListener("click",function(ev){const d=ev.target.closest("[data-tile]");if(d){pickTile(Number(d.dataset.tile),d);}});
+predReset.addEventListener("click",resetPredict);
+PARTS.forEach(function(part){$("listenP"+part.n).addEventListener("click",function(ev){togglePartListen(ev.currentTarget,PART_PLAIN[part.n-1]);});});
+q17opts.addEventListener("click",function(ev){const b=ev.target.closest("[data-p17]");if(b&&!b.disabled){pick17(Number(b.dataset.p17));}});
+watchBtn.addEventListener("click",function(ev){watchEnding(ev.currentTarget);});
+watchAgainBtn.addEventListener("click",function(ev){watchEnding(ev.currentTarget);});
+endingListenBtn.addEventListener("click",function(ev){togglePartListen(ev.currentTarget,ENDING_PLAIN);});
+opinionOpts.addEventListener("click",function(ev){const b=ev.target.closest("[data-opn]");if(b&&!b.disabled&&state.ending.opinion===null){state.ending.opinion=Number(b.dataset.opn);renderOpinion();}});
+quizBlocks.addEventListener("click",function(ev){const b=ev.target.closest("[data-qchip]");if(b&&!b.disabled){pickQuizChip(b.dataset.q,b.dataset.qchip);}});
+matchBase.addEventListener("click",function(ev){const b=ev.target.closest("[data-mbase]");if(b&&!b.disabled){pickBase(b.dataset.mbase);}});
+matchPool.addEventListener("click",function(ev){const b=ev.target.closest("[data-mpast]");if(b){pickPast(b.dataset.mpast);}});
+quizReset.addEventListener("click",resetQuiz);
+bindMCQ($("qList1"),"p1");bindMCQ($("qList2"),"p2");bindMCQ($("qList3"),"p3");bindMCQ($("qList4"),"p4");
+bindMCQ(transList,"trans");bindMCQ(spellList,"spell");bindMCQ(factList,"facts");bindMCQ(bonusList,"bonus");
+flipGrid.addEventListener("click",function(ev){if(ev.target.closest("[data-speak]")){return;}
+const card=ev.target.closest("[data-flip]");if(!card){return;}
+const show=card.querySelector(".flip-back").classList.contains("hidden");setFlip(card,show);});
+flipAllBtn.addEventListener("click",function(){flipGrid.querySelectorAll("[data-flip]").forEach(function(c){setFlip(c,true);});});
+flipHideBtn.addEventListener("click",function(){flipGrid.querySelectorAll("[data-flip]").forEach(function(c){setFlip(c,false);});});
+edDemoBtn.addEventListener("click",function(ev){speak("","looked. arrived. started.",ev.currentTarget);});
+sortTray.addEventListener("click",function(ev){const b=ev.target.closest("[data-schip]");if(!b){return;}
+state.selChip=state.selChip===b.dataset.schip?null:b.dataset.schip;renderSort();});
+document.querySelectorAll("[data-bucket]").forEach(function(bk){bk.addEventListener("click",function(){placeChip(bk.dataset.bucket);});});
+typedList.addEventListener("click",function(ev){const b=ev.target.closest("[data-tcheck]");if(b&&!b.disabled){checkTyped(b.dataset.tcheck);}});
+typedList.addEventListener("keydown",function(ev){if(ev.key==="Enter"&&ev.target.matches("[data-typed]")){ev.preventDefault();checkTyped(ev.target.dataset.typed);}});
+convList.addEventListener("click",function(ev){const b=ev.target.closest("[data-gopt]");if(b&&!b.disabled){answerGap(b.dataset.gopt,Number(b.dataset.gi));}});
+orderList.addEventListener("click",function(ev){
+const pick=ev.target.closest("[data-opick]");if(pick&&!pick.disabled){orderPick(pick.dataset.opick,Number(pick.dataset.idx));return;}
+const chip=ev.target.closest("[data-ochip]");if(chip&&!chip.disabled){orderUndo(chip.dataset.ochip,Number(chip.dataset.pos));return;}
+const clear=ev.target.closest("[data-oclear]");if(clear&&!clear.disabled){state.order[clear.dataset.oclear].placed=[];renderOrder(clear.dataset.oclear);}});
+Object.keys(GAPSETS).forEach(function(key){const body=$(GAPSETS[key].body);
+body.addEventListener("click",function(ev){const b=ev.target.closest("[data-gcheck]");if(b&&!b.disabled){checkGap(b.dataset.gkey,b.dataset.gcheck);}});
+body.addEventListener("keydown",function(ev){if(ev.key==="Enter"&&ev.target.matches("[data-ginput]")){ev.preventDefault();checkGap(ev.target.dataset.gkey,ev.target.dataset.ginput);}});});
+Object.keys(TYPEDSETS).forEach(function(key){const cont=$(TYPEDSETS[key].el);
+cont.addEventListener("click",function(ev){const b=ev.target.closest("[data-t2check]");if(b&&!b.disabled){checkTyped2(b.dataset.t2key,b.dataset.t2check);}});
+cont.addEventListener("keydown",function(ev){if(ev.key==="Enter"&&ev.target.matches("[data-t2input]")){ev.preventDefault();checkTyped2(ev.target.dataset.t2key,ev.target.dataset.t2input);}});});
+sort2Tray.addEventListener("click",function(ev){const b=ev.target.closest("[data-s2chip]");if(!b){return;}
+state.sel2=state.sel2===b.dataset.s2chip?null:b.dataset.s2chip;renderSort2();});
+document.querySelectorAll("[data-b2]").forEach(function(bk){bk.addEventListener("click",function(){place2(bk.dataset.b2);});});
+hw1bList.addEventListener("click",function(ev){
+const m=ev.target.closest("[data-pmode]");if(m&&!m.disabled){const st=state.personal[m.dataset.pmode];if(!st.done){st.mode=m.dataset.pval;buildPersonal();}return;}
+const c=ev.target.closest("[data-pcheck]");if(c&&!c.disabled){checkPersonal(c.dataset.pcheck);}});
+hw1bList.addEventListener("keydown",function(ev){if(ev.key==="Enter"&&ev.target.matches("[data-pinput]")){ev.preventDefault();checkPersonal(ev.target.dataset.pinput);}});
+hw3cList.addEventListener("click",function(ev){const b=ev.target.closest("[data-scheck]");if(b&&!b.disabled){checkSent(b.dataset.scheck);}});
+hw3cList.addEventListener("keydown",function(ev){if(ev.key==="Enter"&&ev.target.matches("[data-sinput]")){ev.preventDefault();checkSent(ev.target.dataset.sinput);}});
+demo1Btn.addEventListener("click",function(){state.demo.d1=!state.demo.d1;renderDemo("d1");});
+demo2Btn.addEventListener("click",function(){state.demo.d2=!state.demo.d2;renderDemo("d2");});
+modelStoryBtn.addEventListener("click",function(){const show=modelStoryBox.classList.contains("hidden");
+modelStoryBox.classList.toggle("hidden",!show);
+modelStoryBtn.textContent=show?"Hide the model story":"Tap to see a model story";});
+modelStoryListen.addEventListener("click",function(ev){speak("",MODEL_STORY,ev.currentTarget);});
+writeCompareBtn.addEventListener("click",function(){const show=writeModelBox.classList.contains("hidden");
+writeModelBox.classList.toggle("hidden",!show);
+writeCompareBtn.textContent=show?"Hide the model":"Compare with a model";});
+restartBtn.addEventListener("click",restart);
+downloadBtn.addEventListener("click",downloadResults);
+modalClose.addEventListener("click",closeCard);
+vocabModal.addEventListener("click",function(ev){if(ev.target===vocabModal){closeCard();}});
+document.addEventListener("keydown",function(ev){if(ev.key==="Escape"&&!vocabModal.classList.contains("hidden")){closeCard();}});
+vcTransBtn.addEventListener("click",function(){const show=vcRu.classList.contains("hidden");
+vcRu.classList.toggle("hidden",!show);vcTransBtn.textContent=show?"Hide translation":"View translation";});
+vcLearn.addEventListener("change",function(){if(!currentWord){return;}
+if(vcLearn.checked){state.learning.add(currentWord.id);}else{state.learning.delete(currentWord.id);}
+refreshBadges();updateScores();save();});
+document.addEventListener("click",function(ev){const d=ev.target.closest("[data-speak]");if(d){speak(d.dataset.key||"",d.dataset.text,d);}});
+
+load();
+buildHero();buildGoals();buildRail();buildWordlist();buildGrammar();buildWarm();buildPredict();buildParts();renderQ17();
+buildCinema();renderOpinion();buildG6();renderQuizAll();renderMatch();
+pickBonus();["p1","p2","p3","p4","trans","spell","facts","bonus"].forEach(renderMCQGroup);
+buildVocab();renderSort();buildTyped();buildConvs();buildOrder();
+["italy","hw3b","hw3d","hw4"].forEach(buildGaps);["hw1a","hw3a"].forEach(buildTyped2);
+buildPersonal();buildSent();renderSort2();
+renderDemo("d1");renderDemo("d2");buildResults();
+modelStoryBox.textContent=MODEL_STORY;writeModelBox.textContent=MODEL_STORY;
+$("warmEmoji").textContent=E.hands;$("leadEmoji").textContent=E.book;$("vocEmoji").textContent=E.books;
+$("vpEmoji").textContent=E.pencil;$("grEmoji").textContent=E.ruler;$("gpEmoji").textContent=E.check;
+$("prEmoji").textContent=E.say;$("wfEmoji").textContent=E.globe;$("rsEmoji").textContent=E.cup;
+setSound(state.sound);refreshBadges();updateHw();updateScores();go(1);
+})();
+</script>
+</body>
+</html>
